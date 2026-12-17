@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アイマス楽曲ランキングメーカー by cocoaP</title>
+<meta name="description" content="アイマス楽曲をA/Bテスト（一対比較）で選んで、自分だけのランキングを作る非公式ファンツールです。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>アイマス楽曲ランキングメーカー <span class="by">by cocoaP</span></h1>
+  <p class="sub">2曲のうち好きな方を選ぶだけ。選ぶほど、あなたのランキングが育ちます。</p>
+  <nav class="tabs">
+    <button id="tab-battle" class="tab active" type="button">対戦</button>
+    <button id="tab-ranking" class="tab" type="button">ランキング</button>
+    <button id="tab-data" class="tab" type="button">データ</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-battle">
+    <div class="toolbar">
+      <label>ブランド
+        <select id="brand-filter">
+          <option value="">全ブランド</option>
+        </select>
+      </label>
+      <span id="stats" class="stats"></span>
+      <button id="undo" type="button" disabled>1手戻す</button>
+    </div>
+
+    <div id="shared-banner" class="banner" hidden>
+      共有されたランキングを表示しています。
+      <button id="shared-close" type="button">自分の対戦に戻る</button>
+    </div>
+
+    <div class="versus">
+      <article class="card" id="card-a"></article>
+      <div class="vs">VS</div>
+      <article class="card" id="card-b"></article>
+    </div>
+
+    <div class="battle-actions">
+      <button id="draw" type="button">引き分け</button>
+    </div>
+    <p class="hint">曲名の下の「この曲を選ぶ」で勝敗が記録されます。知らない曲は「知らない」で候補から外せます。</p>
+  </section>
+
+  <section id="view-ranking" hidden>
+    <div class="toolbar">
+      <label>表示
+        <select id="rank-count">
+          <option value="10">Top 10</option>
+          <option value="30">Top 30</option>
+          <option value="50" selected>Top 50</option>
+          <option value="100">Top 100</option>
+        </select>
+      </label>
+      <button id="share-image" type="button">画像で共有</button>
+      <button id="share-url" type="button">URLで共有</button>
+      <button id="copy-list" type="button">曲名一覧をコピー</button>
+    </div>
+    <ol id="ranking-list" class="ranking"></ol>
+    <p id="ranking-empty" class="hint" hidden>まだ試合がありません。対戦タブで何曲か選んでみてください。</p>
+  </section>
+
+  <section id="view-data" hidden>
+    <h2>保存と引き継ぎ</h2>
+    <p>途中経過はこの端末のブラウザに自動保存されます。機種変更やブラウザのデータ消去に備えて、JSONファイルで書き出しておくのがおすすめです。</p>
+    <div class="data-actions">
+      <button id="export-json" type="button">JSONを書き出す</button>
+      <label class="file-label">JSONを読み込む
+        <input id="import-json" type="file" accept="application/json,.json" hidden>
+      </label>
+      <button id="reset" type="button" class="danger">最初からやり直す</button>
+    </div>
+
+    <h2>知らない曲リスト</h2>
+    <p id="unknown-summary"></p>
+    <ul id="unknown-list" class="unknown"></ul>
+
+    <h2>このサイトについて</h2>
+    <p>非公式のファンツールです。公式運営とは関係ありません。曲データは
+      <a href="https://fujiwarahaji.me/" target="_blank" rel="noopener">アイマス楽曲DB（ふじわらはじめ）</a>
+      を参照しています（毎日自動更新）。歌唱者は代表的な収録メンバーを表示しています。</p>
+    <p id="data-meta" class="hint"></p>
+  </section>
+</main>
+
+<footer>
+  <p>アイマス楽曲ランキングメーカー by cocoaP ／ 非公式ファンツール</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
