@@ -180,6 +180,21 @@ def main() -> int:
                 merged += 1
         print(f"  merged resolved videos: {merged}")
 
+    # Override unit/members with the original (first-release) singers
+    # resolved by tools/resolve_original_singers.py. The DB member list
+    # accumulates every version's singers, so it is only a fallback.
+    singers_path = ROOT / "data" / "original_singers.json"
+    if singers_path.exists():
+        singers = json.loads(singers_path.read_text(encoding="utf-8"))
+        merged = 0
+        for song in enriched:
+            entry = singers.get(song["id"], {})
+            if entry.get("members") or entry.get("unit"):
+                song["unit"] = entry.get("unit", "")
+                song["members"] = entry.get("members", [])
+                merged += 1
+        print(f"  merged original singers: {merged}")
+
     # Drop unreleased / placeholder songs: placeholder titles, or songs with
     # no CD, no live performance and no official video to listen to.
     final, dropped = [], []

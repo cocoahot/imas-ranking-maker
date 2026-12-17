@@ -54,10 +54,12 @@ function matchesOf(id) {
 }
 
 function singerText(song) {
+  if (song.members && song.members.length && song.members.length <= 5) {
+    return song.members.join("、");
+  }
   if (song.unit) return song.unit;
   if (song.members && song.members.length) {
-    const shown = song.members.slice(0, 5).join("、");
-    return song.members.length > 5 ? shown + " ほか" : shown;
+    return song.members.slice(0, 5).join("、") + " ほか";
   }
   return "";
 }
