@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:52:07.754692+00:00",
+ "generated_at": "2026-12-17T15:21:23.031113+00:00",
  "source": "アイマス楽曲DB (https://fujiwarahaji.me/)",
  "brands": {
   "as": "765AS",
@@ -810,12 +810,11 @@
    "url": "https://fujiwarahaji.me/music/as/2768",
    "unit": "",
    "members": [
-    "星井美希",
     "萩原雪歩",
-    "四条貴音",
     "秋月律子",
-    "我那覇響",
-    "北沢志保"
+    "星井美希",
+    "四条貴音",
+    "秋月涼"
    ],
    "video_id": null,
    "brand": "765AS"
