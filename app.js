@@ -105,7 +105,8 @@ function nextPair() {
 }
 
 function snapshot(ids) {
-  const snap = { ratings: {}, unknown: [...state.unknown], matches: state.matches };
+  const snap = { ratings: {}, unknown: [...state.unknown], matches: state.matches,
+    pair: currentPair ? currentPair.map((s) => s.id) : null };
   for (const id of ids) {
     snap.ratings[id] = state.ratings[id] ? { ...state.ratings[id] } : null;
   }
@@ -143,9 +144,11 @@ function undoLast() {
   }
   state.unknown = state.undo.unknown;
   state.matches = state.undo.matches;
+  const pairIds = state.undo.pair;
   state.undo = null;
   saveState();
-  renderBattle();
+  const pair = pairIds ? pairIds.map((id) => songById.get(id)).filter(Boolean) : null;
+  renderBattle(pair && pair.length === 2 ? pair : null);
 }
 
 function renderCard(el, song, opponent) {
@@ -232,8 +235,8 @@ function renderStats() {
   document.getElementById("undo").disabled = !state.undo;
 }
 
-function renderBattle() {
-  currentPair = nextPair();
+function renderBattle(restoredPair = null) {
+  currentPair = restoredPair || nextPair();
   const cardA = document.getElementById("card-a");
   const cardB = document.getElementById("card-b");
   if (!currentPair) {
