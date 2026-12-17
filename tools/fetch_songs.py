@@ -195,6 +195,18 @@ def main() -> int:
                 merged += 1
         print(f"  merged original singers: {merged}")
 
+    # Drop voice-actor-credited radio songs (not idol-credited).
+    va_names = {
+        "たかはし智秋", "今井麻美", "沼倉愛美", "原由実", "浅倉杏美",
+        "原紗友里", "青木瑠璃子", "中村繪里子", "仁後真耶子", "長谷川明子",
+    }
+    before = len(enriched)
+    enriched = [
+        s for s in enriched
+        if not (s.get("members") and all(m in va_names for m in s["members"]))
+    ]
+    print(f"  dropped voice-actor radio songs: {before - len(enriched)}")
+
     # Drop unreleased / placeholder songs: placeholder titles, or songs with
     # no CD, no live performance and no official video to listen to.
     final, dropped = [], []

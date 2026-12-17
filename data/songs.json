@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:21:23.031113+00:00",
+ "generated_at": "2026-12-17T16:36:00.828604+00:00",
  "source": "アイマス楽曲DB (https://fujiwarahaji.me/)",
  "brands": {
   "as": "765AS",
@@ -2387,27 +2387,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-7894",
-   "category": "as",
-   "post_id": 7894,
-   "title": "光跡",
-   "lyricist": "渡辺量",
-   "composer": "中川浩二",
-   "arranger": "ミフメイ",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7894",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "原由実",
-    "浅倉杏美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-7895",
    "category": "as",
    "post_id": 7895,
@@ -2691,27 +2670,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-7911",
-   "category": "as",
-   "post_id": 7911,
-   "title": "だから今夜きみと",
-   "lyricist": "MC TC",
-   "composer": "Taku Inoue a.k.a Slim Clear Eyes",
-   "arranger": "Taku Inoue a.k.a Slim Clear Eyes",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7911",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "原由実",
-    "浅倉杏美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-7912",
    "category": "as",
    "post_id": 7912,
@@ -2861,27 +2819,6 @@
     "秋月律子"
    ],
    "video_id": "1wVJMu2d44A",
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7920",
-   "category": "as",
-   "post_id": 7920,
-   "title": "in WonderRadio",
-   "lyricist": "伊福部崇",
-   "composer": "杉浦“ラフィン”誠一郎",
-   "arranger": "杉浦“ラフィン”誠一郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7920",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "原由実",
-    "浅倉杏美"
-   ],
-   "video_id": null,
    "brand": "765AS"
   },
   {
@@ -3146,26 +3083,6 @@
    "unit": "",
    "members": [
     "菊地真"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7937",
-   "category": "as",
-   "post_id": 7937,
-   "title": "Monday Night Fever☆",
-   "lyricist": "渡部紫緒",
-   "composer": "坂部剛",
-   "arranger": "坂部剛",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7937",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "原由実"
    ],
    "video_id": null,
    "brand": "765AS"
@@ -3992,84 +3909,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-7981",
-   "category": "as",
-   "post_id": 7981,
-   "title": "きっと",
-   "lyricist": "佐伯youthK",
-   "composer": "佐伯youthK",
-   "arranger": "佐伯youthK",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7981",
-   "unit": "",
-   "members": [
-    "浅倉杏美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7982",
-   "category": "as",
-   "post_id": 7982,
-   "title": "continue",
-   "lyricist": "宮崎誠",
-   "composer": "宮崎誠",
-   "arranger": "宮崎誠",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7982",
-   "unit": "",
-   "members": [
-    "原由実"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7983",
-   "category": "as",
-   "post_id": 7983,
-   "title": "Strawberry pain",
-   "lyricist": "石川智晶",
-   "composer": "石川智晶",
-   "arranger": "宮崎誠",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7983",
-   "unit": "",
-   "members": [
-    "沼倉愛美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7984",
-   "category": "as",
-   "post_id": 7984,
-   "title": "ぜんぜんあいたい",
-   "lyricist": "伊福部崇",
-   "composer": "杉浦“ラフィン”誠一郎",
-   "arranger": "杉浦“ラフィン”誠一郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7984",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "浅倉杏美",
-    "原由実"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-7985",
    "category": "as",
    "post_id": 7985,
@@ -4296,48 +4135,6 @@
     "如月千早",
     "高槻やよい",
     "水瀬伊織"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7995",
-   "category": "as",
-   "post_id": 7995,
-   "title": "高速道路",
-   "lyricist": "あさくらあずみ",
-   "composer": "あさくらあずみ",
-   "arranger": "",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7995",
-   "unit": "",
-   "members": [
-    "浅倉杏美",
-    "沼倉愛美",
-    "原由実"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-7996",
-   "category": "as",
-   "post_id": 7996,
-   "title": "HEART AND SOUL",
-   "lyricist": "オノダヒロユキ",
-   "composer": "宮崎誠",
-   "arranger": "宮崎誠",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/7996",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "浅倉杏美",
-    "原由実"
    ],
    "video_id": null,
    "brand": "765AS"
@@ -4846,84 +4643,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8022",
-   "category": "as",
-   "post_id": 8022,
-   "title": "It's ALRIGHT!",
-   "lyricist": "kenko-p",
-   "composer": "R・O・N",
-   "arranger": "R・O・N",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8022",
-   "unit": "",
-   "members": [
-    "沼倉愛美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8023",
-   "category": "as",
-   "post_id": 8023,
-   "title": "Crescent Maze",
-   "lyricist": "BOUNCEBACK",
-   "composer": "水野大輔",
-   "arranger": "水野大輔",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8023",
-   "unit": "",
-   "members": [
-    "原由実"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8024",
-   "category": "as",
-   "post_id": 8024,
-   "title": "SUPERSTAR",
-   "lyricist": "辻純更",
-   "composer": "Ryo Fujimura",
-   "arranger": "佐藤ノリチカ",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8024",
-   "unit": "",
-   "members": [
-    "浅倉杏美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8025",
-   "category": "as",
-   "post_id": 8025,
-   "title": "1,2,3",
-   "lyricist": "佐伯youthK",
-   "composer": "佐伯youthK",
-   "arranger": "藤末樹",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8025",
-   "unit": "",
-   "members": [
-    "沼倉愛美",
-    "原由実",
-    "浅倉杏美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-8026",
    "category": "as",
    "post_id": 8026,
@@ -5007,27 +4726,6 @@
    ],
    "video_id": "7yJbCqiHFbU",
    "video_source": "youtube",
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8031",
-   "category": "as",
-   "post_id": 8031,
-   "title": "Traveler",
-   "lyricist": "今井麻美、原由実、沼倉愛美",
-   "composer": "MIKOTO",
-   "arranger": "生田真心",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8031",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "原由実",
-    "沼倉愛美"
-   ],
-   "video_id": null,
    "brand": "765AS"
   },
   {
@@ -5329,106 +5027,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8047",
-   "category": "as",
-   "post_id": 8047,
-   "title": "AVALON",
-   "lyricist": "三浦誠司",
-   "composer": "南陽子",
-   "arranger": "三浦誠司、南陽子",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8047",
-   "unit": "",
-   "members": [
-    "沼倉愛美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8048",
-   "category": "as",
-   "post_id": 8048,
-   "title": "SHADOWLESS",
-   "lyricist": "谷山浩子",
-   "composer": "谷山浩子",
-   "arranger": "佐藤泰将",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8048",
-   "unit": "",
-   "members": [
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8049",
-   "category": "as",
-   "post_id": 8049,
-   "title": "DEAD or ALIVE",
-   "lyricist": "奥井雅美",
-   "composer": "IMAJO",
-   "arranger": "IMAJO",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8049",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "原由実",
-    "沼倉愛美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8050",
-   "category": "as",
-   "post_id": 8050,
-   "title": "はっぴぃ☆ほりっく",
-   "lyricist": "辻純更",
-   "composer": "吉野貴雄",
-   "arranger": "梅堀淳",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8050",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "原由実",
-    "沼倉愛美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8051",
-   "category": "as",
-   "post_id": 8051,
-   "title": "One Step",
-   "lyricist": "宮崎誠",
-   "composer": "宮崎誠",
-   "arranger": "宮崎誠",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8051",
-   "unit": "",
-   "members": [
-    "原由実"
-   ],
-   "video_id": "BUMi4ingHSI",
-   "video_source": "youtube",
-   "brand": "765AS"
-  },
-  {
    "id": "as-8053",
    "category": "as",
    "post_id": 8053,
@@ -5621,26 +5219,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8062",
-   "category": "as",
-   "post_id": 8062,
-   "title": "Looking For Love",
-   "lyricist": "中村恵",
-   "composer": "佐々木宏人",
-   "arranger": "佐々木宏人",
-   "idol_count": 2,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8062",
-   "unit": "EXA",
-   "members": [
-    "中村繪里子",
-    "長谷川明子"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-8063",
    "category": "as",
    "post_id": 8063,
@@ -5725,242 +5303,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8068",
-   "category": "as",
-   "post_id": 8068,
-   "title": "赤い花咲いた",
-   "lyricist": "柚木美祐",
-   "composer": "小林俊太郎",
-   "arranger": "小林俊太郎、竹中文一",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8068",
-   "unit": "",
-   "members": [
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8069",
-   "category": "as",
-   "post_id": 8069,
-   "title": "エール",
-   "lyricist": "貝田由里子",
-   "composer": "池月源",
-   "arranger": "池月源、西本卓朗",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8069",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8070",
-   "category": "as",
-   "post_id": 8070,
-   "title": "ギフト",
-   "lyricist": "岩里祐穂",
-   "composer": "山下恭文",
-   "arranger": "山下恭文",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8070",
-   "unit": "",
-   "members": [
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8071",
-   "category": "as",
-   "post_id": 8071,
-   "title": "sunshine",
-   "lyricist": "貝田由里子",
-   "composer": "内藤匠",
-   "arranger": "内藤匠",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8071",
-   "unit": "",
-   "members": [
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8072",
-   "category": "as",
-   "post_id": 8072,
-   "title": "JM―Justify Myself―",
-   "lyricist": "柚木美祐",
-   "composer": "岸井将",
-   "arranger": "佐藤和郎、岸井将",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8072",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8073",
-   "category": "as",
-   "post_id": 8073,
-   "title": "Smile Smile Smile",
-   "lyricist": "森由里子",
-   "composer": "岸井将",
-   "arranger": "岸井将、竹中文一",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8073",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8074",
-   "category": "as",
-   "post_id": 8074,
-   "title": "7 colors",
-   "lyricist": "森由里子",
-   "composer": "山下恭文",
-   "arranger": "山下恭文",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8074",
-   "unit": "",
-   "members": [
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8075",
-   "category": "as",
-   "post_id": 8075,
-   "title": "てがみうた",
-   "lyricist": "只野菜摘",
-   "composer": "宮垣憲一郎",
-   "arranger": "宮垣憲一郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8075",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8076",
-   "category": "as",
-   "post_id": 8076,
-   "title": "pinkのfebruary",
-   "lyricist": "只野菜摘",
-   "composer": "佐藤和郎",
-   "arranger": "佐藤和郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8076",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8077",
-   "category": "as",
-   "post_id": 8077,
-   "title": "また、はじめよう。",
-   "lyricist": "今井麻美",
-   "composer": "佐藤和郎",
-   "arranger": "佐藤和郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8077",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8078",
-   "category": "as",
-   "post_id": 8078,
-   "title": "Melting season",
-   "lyricist": "只野菜摘",
-   "composer": "内藤匠",
-   "arranger": "内藤匠",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8078",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8079",
-   "category": "as",
-   "post_id": 8079,
-   "title": "Lady☆Cake",
-   "lyricist": "三重野瞳",
-   "composer": "宮垣憲一郎",
-   "arranger": "宮垣憲一郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8079",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-8080",
    "category": "as",
    "post_id": 8080,
@@ -6016,26 +5358,6 @@
     "我那覇響"
    ],
    "video_id": "qDUhwBBHews",
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8084",
-   "category": "as",
-   "post_id": 8084,
-   "title": "僕はあなたに恋する",
-   "lyricist": "中村恵",
-   "composer": "佐々木宏人",
-   "arranger": "佐々木宏人",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8084",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
    "brand": "765AS"
   },
   {
@@ -6336,27 +5658,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8106",
-   "category": "as",
-   "post_id": 8106,
-   "title": "FO(U)R",
-   "lyricist": "yura",
-   "composer": "神前暁",
-   "arranger": "神前暁",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8106",
-   "unit": "you-i",
-   "members": [
-    "中村繪里子",
-    "今井麻美",
-    "仁後真耶子"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-8107",
    "category": "as",
    "post_id": 8107,
@@ -6381,86 +5682,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8108",
-   "category": "as",
-   "post_id": 8108,
-   "title": "アイレデッスカ!?",
-   "lyricist": "ちあking、ミンゴス、リスナーP有志",
-   "composer": "松田信男",
-   "arranger": "松田信男",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8108",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8109",
-   "category": "as",
-   "post_id": 8109,
-   "title": "あしたアイシテル",
-   "lyricist": "里乃塚玲央",
-   "composer": "小杉保夫",
-   "arranger": "小杉保夫、樫原伸彦",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8109",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8110",
-   "category": "as",
-   "post_id": 8110,
-   "title": "Inspire",
-   "lyricist": "園田凌士",
-   "composer": "菊田大介",
-   "arranger": "菊田大介",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8110",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8111",
-   "category": "as",
-   "post_id": 8111,
-   "title": "Contradiction",
-   "lyricist": "kanoko",
-   "composer": "桜庭統",
-   "arranger": "桜庭統",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8111",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-8112",
    "category": "as",
    "post_id": 8112,
@@ -6475,25 +5696,6 @@
    "unit": "",
    "members": [
     "星井美希"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8113",
-   "category": "as",
-   "post_id": 8113,
-   "title": "Still Love",
-   "lyricist": "荘野ジュリ",
-   "composer": "Jin Nakamura",
-   "arranger": "Jin Nakamura",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8113",
-   "unit": "",
-   "members": [
-    "今井麻美"
    ],
    "video_id": null,
    "brand": "765AS"
@@ -6544,26 +5746,6 @@
     "四条貴音",
     "我那覇響",
     "秋月律子"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8116",
-   "category": "as",
-   "post_id": 8116,
-   "title": "春の日差し",
-   "lyricist": "中村恵",
-   "composer": "佐々木宏人",
-   "arranger": "佐々木宏人",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8116",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
    ],
    "video_id": null,
    "brand": "765AS"
@@ -6644,27 +5826,6 @@
    "members": [
     "音無小鳥",
     "featuring T"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8124",
-   "category": "as",
-   "post_id": 8124,
-   "title": "アナタのヒトコト",
-   "lyricist": "伊那村さちこ",
-   "composer": "佐々木宏人",
-   "arranger": "佐々木宏人",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8124",
-   "unit": "Engage!",
-   "members": [
-    "中村繪里子",
-    "今井麻美",
-    "仁後真耶子"
    ],
    "video_id": null,
    "brand": "765AS"
@@ -6838,64 +5999,6 @@
    "brand": "765AS"
   },
   {
-   "id": "as-8135",
-   "category": "as",
-   "post_id": 8135,
-   "title": "Okey-dokey",
-   "lyricist": "森由里子",
-   "composer": "神前暁",
-   "arranger": "神前暁",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8135",
-   "unit": "",
-   "members": [
-    "今井麻美",
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8136",
-   "category": "as",
-   "post_id": 8136,
-   "title": "声が聴こえる",
-   "lyricist": "今井麻美",
-   "composer": "s.a.u.",
-   "arranger": "s.a.u.",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8136",
-   "unit": "",
-   "members": [
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8137",
-   "category": "as",
-   "post_id": 8137,
-   "title": "BEST ROAD",
-   "lyricist": "たかはし智秋",
-   "composer": "宮島律子",
-   "arranger": "宮原恵太、宮島律子",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8137",
-   "unit": "",
-   "members": [
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
    "id": "as-8138",
    "category": "as",
    "post_id": 8138,
@@ -6990,105 +6093,6 @@
    ],
    "video_id": "RbyY1fQiBCQ",
    "video_source": "youtube",
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8144",
-   "category": "as",
-   "post_id": 8144,
-   "title": "URGENT!!!",
-   "lyricist": "Chang Jung",
-   "composer": "神前暁",
-   "arranger": "神前暁",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8144",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8145",
-   "category": "as",
-   "post_id": 8145,
-   "title": "月下祭～la festa sotto la luna～",
-   "lyricist": "今井麻美",
-   "composer": "椎名豪",
-   "arranger": "椎名豪",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 1,
-   "url": "https://fujiwarahaji.me/music/as/8145",
-   "unit": "",
-   "members": [
-    "今井麻美"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8146",
-   "category": "as",
-   "post_id": 8146,
-   "title": "STYLISH QUEEN★",
-   "lyricist": "たかはし智秋",
-   "composer": "上田晃司",
-   "arranger": "上田晃司、景家淳",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8146",
-   "unit": "",
-   "members": [
-    "たかはし智秋"
-   ],
-   "video_id": null,
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8147",
-   "category": "as",
-   "post_id": 8147,
-   "title": "太陽と月",
-   "lyricist": "柚木美祐",
-   "composer": "Jesahm",
-   "arranger": "Jesahm",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8147",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": "rQ7ELakTB64",
-   "video_source": "youtube",
-   "brand": "765AS"
-  },
-  {
-   "id": "as-8148",
-   "category": "as",
-   "post_id": 8148,
-   "title": "夢見る頃",
-   "lyricist": "Chang Jung",
-   "composer": "大橋恵",
-   "arranger": "大橋恵",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/as/8148",
-   "unit": "",
-   "members": [
-    "たかはし智秋",
-    "今井麻美"
-   ],
-   "video_id": null,
    "brand": "765AS"
   },
   {
@@ -10292,66 +9296,6 @@
    "brand": "シンデレラガールズ"
   },
   {
-   "id": "cg-548",
-   "category": "cg",
-   "post_id": 548,
-   "title": "でれぱDEないと",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "吟",
-   "arranger": "橋本由香利",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 8,
-   "url": "https://fujiwarahaji.me/music/cg/548",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": "bGxRQC3ZVts",
-   "brand": "シンデレラガールズ"
-  },
-  {
-   "id": "cg-555",
-   "category": "cg",
-   "post_id": 555,
-   "title": "でれぱれ〜ど",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "田村信二",
-   "arranger": "奥井康介",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 6,
-   "url": "https://fujiwarahaji.me/music/cg/555",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": "l8mBxx8rFa4",
-   "brand": "シンデレラガールズ"
-  },
-  {
-   "id": "cg-560",
-   "category": "cg",
-   "post_id": 560,
-   "title": "Advance",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "平清十郎",
-   "arranger": "平清十郎",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 0,
-   "url": "https://fujiwarahaji.me/music/cg/560",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": "CKDsdaUn9qI",
-   "brand": "シンデレラガールズ"
-  },
-  {
    "id": "cg-593",
    "category": "cg",
    "post_id": 593,
@@ -12067,26 +11011,6 @@
    "brand": "シンデレラガールズ"
   },
   {
-   "id": "cg-3146",
-   "category": "cg",
-   "post_id": 3146,
-   "title": "デレぱにぱにック",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "長谷川智樹",
-   "arranger": "長谷川智樹",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 6,
-   "url": "https://fujiwarahaji.me/music/cg/3146",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": "dgslQyX7noc",
-   "brand": "シンデレラガールズ"
-  },
-  {
    "id": "cg-3188",
    "category": "cg",
    "post_id": 3188,
@@ -13451,26 +12375,6 @@
    "brand": "シンデレラガールズ"
   },
   {
-   "id": "cg-4239",
-   "category": "cg",
-   "post_id": 4239,
-   "title": "Deep Re Paradime",
-   "lyricist": "",
-   "composer": "",
-   "arranger": "",
-   "idol_count": 0,
-   "cd_count": 0,
-   "live_count": 1,
-   "url": "https://fujiwarahaji.me/music/cg/4239",
-   "unit": "CINDERELLA PARTY!",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": null,
-   "brand": "シンデレラガールズ"
-  },
-  {
    "id": "cg-4258",
    "category": "cg",
    "post_id": 4258,
@@ -14201,26 +13105,6 @@
     "藤原肇"
    ],
    "video_id": "3r8SLmVdQTc",
-   "brand": "シンデレラガールズ"
-  },
-  {
-   "id": "cg-5030",
-   "category": "cg",
-   "post_id": 5030,
-   "title": "デレパノココロ",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "AJURIKA",
-   "arranger": "AJURIKA",
-   "idol_count": 0,
-   "cd_count": 1,
-   "live_count": 2,
-   "url": "https://fujiwarahaji.me/music/cg/5030",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": "t_v_FIf1ci8",
    "brand": "シンデレラガールズ"
   },
   {
@@ -15131,26 +14015,6 @@
    "brand": "シンデレラガールズ"
   },
   {
-   "id": "cg-5825",
-   "category": "cg",
-   "post_id": 5825,
-   "title": "デレパの神曲",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "滝澤俊輔",
-   "arranger": "滝澤俊輔",
-   "idol_count": 2,
-   "cd_count": 1,
-   "live_count": 3,
-   "url": "https://fujiwarahaji.me/music/cg/5825",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": null,
-   "brand": "シンデレラガールズ"
-  },
-  {
    "id": "cg-5830",
    "category": "cg",
    "post_id": 5830,
@@ -15825,26 +14689,6 @@
     "二宮飛鳥"
    ],
    "video_id": "cMD2myLmbGI",
-   "brand": "シンデレラガールズ"
-  },
-  {
-   "id": "cg-9723",
-   "category": "cg",
-   "post_id": 9723,
-   "title": "でれぱ 拾年の宴",
-   "lyricist": "原紗友里（本田未央役）、青木瑠璃子（多田李衣菜役）",
-   "composer": "滝澤俊輔",
-   "arranger": "滝澤俊輔",
-   "idol_count": 2,
-   "cd_count": 1,
-   "live_count": 6,
-   "url": "https://fujiwarahaji.me/music/cg/9723",
-   "unit": "",
-   "members": [
-    "原紗友里",
-    "青木瑠璃子"
-   ],
-   "video_id": "fPV4H6u5skc",
    "brand": "シンデレラガールズ"
   },
   {
