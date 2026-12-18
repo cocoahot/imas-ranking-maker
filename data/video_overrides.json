@@ -1,10 +1,22 @@
 {
+ "as-11578": {
+  "attempted_at": "2026-12-18T00:00:57.651522+00:00",
+  "video_id": null
+ },
+ "as-14212": {
+  "attempted_at": "2026-12-18T00:00:57.651533+00:00",
+  "video_id": null
+ },
  "as-2671": {
   "artist": "Haruka Amami (CV: Eriko Nakamura), Yayoi Takatsuki (CV: Mayako Nigo) & Iori Minase (CV: Rie Kugimiya)",
   "matched_title": "Go My Way!! (M@ster Version)",
   "score": 103.0,
   "source": "youtube",
   "video_id": "x0KzJYb7kCo"
+ },
+ "as-2687": {
+  "attempted_at": "2026-12-17T23:59:43.991616+00:00",
+  "video_id": null
  },
  "as-2688": {
   "artist": "Yayoi Takatsuki (CV: Mayako Nigo), Ami / Mami Futami (CV: Asami Shimoda), Iori Minase (CV: Rie Kugimiya) & Hibiki Ganaha (CV: Manami Numakura)",
@@ -48,6 +60,10 @@
   "source": "youtube",
   "video_id": "Iox3M6bDbdg"
  },
+ "as-2768": {
+  "attempted_at": "2026-12-17T23:59:44.358727+00:00",
+  "video_id": null
+ },
  "as-2769": {
   "artist": "Miki Hoshii (CV: Akiko Hasegawa), Yayoi Takatsuki (CV: Mayako Nigo) & Ami Futami (CV: Asami Shimoda)",
   "matched_title": "Do-Dai (M@ster Version)",
@@ -62,12 +78,20 @@
   "source": "youtube",
   "video_id": "fHEUD9WqafM"
  },
+ "as-2803": {
+  "attempted_at": "2026-12-17T23:59:44.358744+00:00",
+  "video_id": null
+ },
  "as-2806": {
   "artist": "Haruka Amami (CV: Eriko Nakamura), Yukiho Hagiwara (CV: Yurina Hase), Makoto Kikuchi (CV: Hiromi Hirata), Iori Minase (CV: Rie Kugimiya), Hibiki Ganaha (CV: Manami Numakura) & Ritsuko Akizuki (CV: Naomi Wakabayashi)",
   "matched_title": "チェリー - Cherry",
   "score": 103.0,
   "source": "youtube",
   "video_id": "jvf5bRPwaUM"
+ },
+ "as-2807": {
+  "attempted_at": "2026-12-17T23:59:44.358750+00:00",
+  "video_id": null
  },
  "as-2834": {
   "artist": "Haruka Amami (CV: Eriko Nakamura), Chihaya Kisaragi (CV: Asami Imai), Miki Hoshii (CV: Akiko Hasegawa), Yukiho Hagiwara (CV: Azumi Asakura)",
@@ -76,12 +100,28 @@
   "source": "youtube",
   "video_id": "x6c2mGGNHzY"
  },
+ "as-4092": {
+  "attempted_at": "2026-12-17T23:59:45.623740+00:00",
+  "video_id": null
+ },
+ "as-4414": {
+  "attempted_at": "2026-12-17T23:59:45.982818+00:00",
+  "video_id": null
+ },
+ "as-4991": {
+  "attempted_at": "2026-12-17T23:59:46.017965+00:00",
+  "video_id": null
+ },
  "as-5114": {
   "artist": "Haruka Amami (CV: Eriko Nakamura), Yukiho Hagiwara (CV: Yurina Hase) & Ritsuko Akizuki (CV: Naomi Wakabayashi)",
   "matched_title": "魔法をかけて！ (M@STER VERSION) - Mahou Wo Kakete! (M@ster Version)",
   "score": 103.0,
   "source": "youtube",
   "video_id": "NuwC9yukwuQ"
+ },
+ "as-5664": {
+  "attempted_at": "2026-12-17T23:59:46.553626+00:00",
+  "video_id": null
  },
  "as-6950": {
   "artist": "Haruka Amami (CV: Eriko Nakamura), Miki Hoshii (CV: Akiko Hasegawa), Yayoi Takatsuki (CV: Mayako Nigo), Ami / Mami Futami (CV: Asami Shimoda) & Azusa Miura (CV: Chiaki Takahashi)",
@@ -90,12 +130,308 @@
   "source": "youtube",
   "video_id": "FMpR24DmjXw"
  },
+ "as-7877": {
+  "attempted_at": "2026-12-17T23:59:47.653761+00:00",
+  "video_id": null
+ },
+ "as-7878": {
+  "attempted_at": "2026-12-17T23:59:47.936804+00:00",
+  "video_id": null
+ },
+ "as-7880": {
+  "attempted_at": "2026-12-17T23:59:48.023023+00:00",
+  "video_id": null
+ },
+ "as-7883": {
+  "attempted_at": "2026-12-17T23:59:48.193591+00:00",
+  "video_id": null
+ },
+ "as-7884": {
+  "attempted_at": "2026-12-17T23:59:49.445818+00:00",
+  "video_id": null
+ },
+ "as-7885": {
+  "attempted_at": "2026-12-17T23:59:51.203833+00:00",
+  "video_id": null
+ },
+ "as-7886": {
+  "attempted_at": "2026-12-17T23:59:51.203850+00:00",
+  "video_id": null
+ },
+ "as-7887": {
+  "attempted_at": "2026-12-17T23:59:51.203855+00:00",
+  "video_id": null
+ },
+ "as-7888": {
+  "attempted_at": "2026-12-17T23:59:51.303876+00:00",
+  "video_id": null
+ },
+ "as-7890": {
+  "attempted_at": "2026-12-17T23:59:51.624255+00:00",
+  "video_id": null
+ },
+ "as-7891": {
+  "attempted_at": "2026-12-17T23:59:51.729759+00:00",
+  "video_id": null
+ },
+ "as-7893": {
+  "attempted_at": "2026-12-17T23:59:52.851477+00:00",
+  "video_id": null
+ },
+ "as-7895": {
+  "attempted_at": "2026-12-17T23:59:53.017463+00:00",
+  "video_id": null
+ },
+ "as-7896": {
+  "attempted_at": "2026-12-17T23:59:53.344212+00:00",
+  "video_id": null
+ },
+ "as-7897": {
+  "attempted_at": "2026-12-17T23:59:53.491140+00:00",
+  "video_id": null
+ },
+ "as-7898": {
+  "attempted_at": "2026-12-17T23:59:54.568739+00:00",
+  "video_id": null
+ },
+ "as-7899": {
+  "attempted_at": "2026-12-17T23:59:54.794209+00:00",
+  "video_id": null
+ },
+ "as-7902": {
+  "attempted_at": "2026-12-17T23:59:54.835223+00:00",
+  "video_id": null
+ },
+ "as-7903": {
+  "attempted_at": "2026-12-17T23:59:55.476518+00:00",
+  "video_id": null
+ },
  "as-7904": {
   "artist": "Mia Taylor (CV: Shu Uchida)",
   "matched_title": "Lemonade",
   "score": 103.0,
   "source": "youtube",
   "video_id": "Z1fnwLbxkHc"
+ },
+ "as-7905": {
+  "attempted_at": "2026-12-17T23:59:56.282010+00:00",
+  "video_id": null
+ },
+ "as-7906": {
+  "attempted_at": "2026-12-17T23:59:56.522817+00:00",
+  "video_id": null
+ },
+ "as-7907": {
+  "attempted_at": "2026-12-17T23:59:56.623410+00:00",
+  "video_id": null
+ },
+ "as-7909": {
+  "attempted_at": "2026-12-17T23:59:57.422259+00:00",
+  "video_id": null
+ },
+ "as-7912": {
+  "attempted_at": "2026-12-17T23:59:58.002996+00:00",
+  "video_id": null
+ },
+ "as-7913": {
+  "attempted_at": "2026-12-17T23:59:58.261180+00:00",
+  "video_id": null
+ },
+ "as-7914": {
+  "attempted_at": "2026-12-17T23:59:58.307317+00:00",
+  "video_id": null
+ },
+ "as-7915": {
+  "attempted_at": "2026-12-17T23:59:59.465071+00:00",
+  "video_id": null
+ },
+ "as-7918": {
+  "attempted_at": "2026-12-17T23:59:59.808806+00:00",
+  "video_id": null
+ },
+ "as-7921": {
+  "attempted_at": "2026-12-17T23:59:59.851780+00:00",
+  "video_id": null
+ },
+ "as-7922": {
+  "attempted_at": "2026-12-18T00:00:00.106546+00:00",
+  "video_id": null
+ },
+ "as-7923": {
+  "attempted_at": "2026-12-18T00:00:01.423136+00:00",
+  "video_id": null
+ },
+ "as-7924": {
+  "attempted_at": "2026-12-18T00:00:02.113656+00:00",
+  "video_id": null
+ },
+ "as-7926": {
+  "attempted_at": "2026-12-18T00:00:02.254032+00:00",
+  "video_id": null
+ },
+ "as-7927": {
+  "attempted_at": "2026-12-18T00:00:02.612040+00:00",
+  "video_id": null
+ },
+ "as-7928": {
+  "attempted_at": "2026-12-18T00:00:03.411704+00:00",
+  "video_id": null
+ },
+ "as-7929": {
+  "attempted_at": "2026-12-18T00:00:03.746465+00:00",
+  "video_id": null
+ },
+ "as-7930": {
+  "attempted_at": "2026-12-18T00:00:04.117855+00:00",
+  "video_id": null
+ },
+ "as-7931": {
+  "attempted_at": "2026-12-18T00:00:04.639058+00:00",
+  "video_id": null
+ },
+ "as-7932": {
+  "attempted_at": "2026-12-18T00:00:05.248331+00:00",
+  "video_id": null
+ },
+ "as-7933": {
+  "attempted_at": "2026-12-18T00:00:05.660330+00:00",
+  "video_id": null
+ },
+ "as-7934": {
+  "attempted_at": "2026-12-18T00:00:06.057389+00:00",
+  "video_id": null
+ },
+ "as-7935": {
+  "attempted_at": "2026-12-18T00:00:06.331607+00:00",
+  "video_id": null
+ },
+ "as-7938": {
+  "attempted_at": "2026-12-18T00:00:07.229012+00:00",
+  "video_id": null
+ },
+ "as-7940": {
+  "attempted_at": "2026-12-18T00:00:07.588046+00:00",
+  "video_id": null
+ },
+ "as-7942": {
+  "attempted_at": "2026-12-18T00:00:07.602349+00:00",
+  "video_id": null
+ },
+ "as-7943": {
+  "attempted_at": "2026-12-18T00:00:08.152146+00:00",
+  "video_id": null
+ },
+ "as-7944": {
+  "attempted_at": "2026-12-18T00:00:09.009932+00:00",
+  "video_id": null
+ },
+ "as-7945": {
+  "attempted_at": "2026-12-18T00:00:09.578622+00:00",
+  "video_id": null
+ },
+ "as-7946": {
+  "attempted_at": "2026-12-18T00:00:09.578638+00:00",
+  "video_id": null
+ },
+ "as-7947": {
+  "attempted_at": "2026-12-18T00:00:10.508786+00:00",
+  "video_id": null
+ },
+ "as-7948": {
+  "attempted_at": "2026-12-18T00:00:10.700729+00:00",
+  "video_id": null
+ },
+ "as-7949": {
+  "attempted_at": "2026-12-18T00:00:11.424204+00:00",
+  "video_id": null
+ },
+ "as-7950": {
+  "attempted_at": "2026-12-18T00:00:11.510266+00:00",
+  "video_id": null
+ },
+ "as-7951": {
+  "attempted_at": "2026-12-18T00:00:12.447523+00:00",
+  "video_id": null
+ },
+ "as-7952": {
+  "attempted_at": "2026-12-18T00:00:12.447541+00:00",
+  "video_id": null
+ },
+ "as-7953": {
+  "attempted_at": "2026-12-18T00:00:18.226980+00:00",
+  "video_id": null
+ },
+ "as-7954": {
+  "attempted_at": "2026-12-18T00:00:18.226995+00:00",
+  "video_id": null
+ },
+ "as-7955": {
+  "attempted_at": "2026-12-18T00:00:18.227000+00:00",
+  "video_id": null
+ },
+ "as-7956": {
+  "attempted_at": "2026-12-18T00:00:18.227003+00:00",
+  "video_id": null
+ },
+ "as-7957": {
+  "attempted_at": "2026-12-18T00:00:18.227006+00:00",
+  "video_id": null
+ },
+ "as-7958": {
+  "attempted_at": "2026-12-18T00:00:18.227010+00:00",
+  "video_id": null
+ },
+ "as-7959": {
+  "attempted_at": "2026-12-18T00:00:18.227012+00:00",
+  "video_id": null
+ },
+ "as-7960": {
+  "attempted_at": "2026-12-18T00:00:18.227015+00:00",
+  "video_id": null
+ },
+ "as-7961": {
+  "attempted_at": "2026-12-18T00:00:18.227019+00:00",
+  "video_id": null
+ },
+ "as-7962": {
+  "attempted_at": "2026-12-18T00:00:18.227022+00:00",
+  "video_id": null
+ },
+ "as-7963": {
+  "attempted_at": "2026-12-18T00:00:19.761413+00:00",
+  "video_id": null
+ },
+ "as-7964": {
+  "attempted_at": "2026-12-18T00:00:20.252585+00:00",
+  "video_id": null
+ },
+ "as-7965": {
+  "attempted_at": "2026-12-18T00:00:20.252603+00:00",
+  "video_id": null
+ },
+ "as-7966": {
+  "attempted_at": "2026-12-18T00:00:20.353116+00:00",
+  "video_id": null
+ },
+ "as-7967": {
+  "attempted_at": "2026-12-18T00:00:22.153772+00:00",
+  "video_id": null
+ },
+ "as-7968": {
+  "attempted_at": "2026-12-18T00:00:22.550337+00:00",
+  "video_id": null
+ },
+ "as-7969": {
+  "attempted_at": "2026-12-18T00:00:22.550358+00:00",
+  "video_id": null
+ },
+ "as-7970": {
+  "attempted_at": "2026-12-18T00:00:22.552228+00:00",
+  "video_id": null
+ },
+ "as-7971": {
+  "attempted_at": "2026-12-18T00:00:24.133575+00:00",
+  "video_id": null
  },
  "as-7973": {
   "artist": "Kotori Otonashi (CV: Juri Takita)",
@@ -104,12 +440,60 @@
   "source": "youtube",
   "video_id": "KWDlhrB2GEg"
  },
+ "as-7974": {
+  "attempted_at": "2026-12-18T00:00:24.186972+00:00",
+  "video_id": null
+ },
  "as-7975": {
   "artist": "Mana Nagase (CV:Sayaka Kanda)",
   "matched_title": "First Step",
   "score": 103.0,
   "source": "youtube",
   "video_id": "nOUhCSApqsg"
+ },
+ "as-7976": {
+  "attempted_at": "2026-12-18T00:00:24.543265+00:00",
+  "video_id": null
+ },
+ "as-7977": {
+  "attempted_at": "2026-12-18T00:00:24.543284+00:00",
+  "video_id": null
+ },
+ "as-7978": {
+  "attempted_at": "2026-12-18T00:00:26.467637+00:00",
+  "video_id": null
+ },
+ "as-7979": {
+  "attempted_at": "2026-12-18T00:00:26.505256+00:00",
+  "video_id": null
+ },
+ "as-7980": {
+  "attempted_at": "2026-12-18T00:00:26.505268+00:00",
+  "video_id": null
+ },
+ "as-7985": {
+  "attempted_at": "2026-12-18T00:00:26.894097+00:00",
+  "video_id": null
+ },
+ "as-7986": {
+  "attempted_at": "2026-12-18T00:00:28.246294+00:00",
+  "video_id": null
+ },
+ "as-7987": {
+  "attempted_at": "2026-12-18T00:00:28.798667+00:00",
+  "video_id": null
+ },
+ "as-7988": {
+  "attempted_at": "2026-12-18T00:00:28.798695+00:00",
+  "video_id": null
+ },
+ "as-7989": {
+  "attempted_at": "2026-12-18T00:00:29.452374+00:00",
+  "video_id": null
+ },
+ "as-7990": {
+  "attempted_at": "2026-12-18T00:00:30.201675+00:00",
+  "video_id": null
  },
  "as-7991": {
   "artist": "Ami Futami (CV: Asami Shimoda), Iori Minase (CV: Rie Kugimiya) & Azusa Miura (CV: Chiaki Takahashi)",
@@ -118,12 +502,28 @@
   "source": "youtube",
   "video_id": "mDn8lKLbjOQ"
  },
+ "as-7992": {
+  "attempted_at": "2026-12-18T00:00:30.201693+00:00",
+  "video_id": null
+ },
  "as-7993": {
   "artist": "Miki Hoshii (CV: Akiko Hasegawa), Takane Shijou (CV: Yumi Hara) & Hibiki Ganaha (CV: Manami Numakura)",
   "matched_title": "初恋 〜一章 片想いの桜〜 - Hatsukoi: Isshou Kataomoi No Sakura",
   "score": 103.0,
   "source": "youtube",
   "video_id": "cvBpbhzeOMA"
+ },
+ "as-7994": {
+  "attempted_at": "2026-12-18T00:00:30.626209+00:00",
+  "video_id": null
+ },
+ "as-7997": {
+  "attempted_at": "2026-12-18T00:00:31.510182+00:00",
+  "video_id": null
+ },
+ "as-7998": {
+  "attempted_at": "2026-12-18T00:00:36.981861+00:00",
+  "video_id": null
  },
  "as-7999": {
   "artist": "Haruka Amami (CV: Eriko Nakamura), Chihaya Kisaragi (CV: Asami Imai), Ami / Mami Futami (CV: Asami Shimoda), Azusa Miura (CV: Chiaki Takahashi), Takane Shijou (CV: Yumi Hara) & Hibiki Ganaha (CV: Manami Numakura)",
@@ -146,6 +546,18 @@
   "source": "youtube",
   "video_id": "kXRioFeFhN8"
  },
+ "as-8002": {
+  "attempted_at": "2026-12-18T00:00:36.981881+00:00",
+  "video_id": null
+ },
+ "as-8003": {
+  "attempted_at": "2026-12-18T00:00:36.981888+00:00",
+  "video_id": null
+ },
+ "as-8004": {
+  "attempted_at": "2026-12-18T00:00:36.983865+00:00",
+  "video_id": null
+ },
  "as-8005": {
   "artist": "Makoto Kikuchi (CV: Hiromi Hirata)",
   "matched_title": "チアリングレター - Cheering Letter",
@@ -167,12 +579,68 @@
   "source": "youtube",
   "video_id": "QKuQ69jIpvs"
  },
+ "as-8008": {
+  "attempted_at": "2026-12-18T00:00:36.983880+00:00",
+  "video_id": null
+ },
+ "as-8009": {
+  "attempted_at": "2026-12-18T00:00:36.983887+00:00",
+  "video_id": null
+ },
+ "as-8010": {
+  "attempted_at": "2026-12-18T00:00:36.983892+00:00",
+  "video_id": null
+ },
+ "as-8011": {
+  "attempted_at": "2026-12-18T00:00:37.378112+00:00",
+  "video_id": null
+ },
+ "as-8012": {
+  "attempted_at": "2026-12-18T00:00:38.427492+00:00",
+  "video_id": null
+ },
+ "as-8013": {
+  "attempted_at": "2026-12-18T00:00:38.688169+00:00",
+  "video_id": null
+ },
+ "as-8014": {
+  "attempted_at": "2026-12-18T00:00:41.493042+00:00",
+  "video_id": null
+ },
+ "as-8016": {
+  "attempted_at": "2026-12-18T00:00:41.493062+00:00",
+  "video_id": null
+ },
+ "as-8017": {
+  "attempted_at": "2026-12-18T00:00:41.493068+00:00",
+  "video_id": null
+ },
+ "as-8018": {
+  "attempted_at": "2026-12-18T00:00:41.493072+00:00",
+  "video_id": null
+ },
+ "as-8019": {
+  "attempted_at": "2026-12-18T00:00:41.619366+00:00",
+  "video_id": null
+ },
+ "as-8020": {
+  "attempted_at": "2026-12-18T00:00:42.390759+00:00",
+  "video_id": null
+ },
+ "as-8021": {
+  "attempted_at": "2026-12-18T00:00:43.003403+00:00",
+  "video_id": null
+ },
  "as-8026": {
   "artist": "Miki Hoshii (CV: Akiko Hasegawa), Chihaya Kisaragi (CV: Asami Imai), Makoto Kikuchi (CV: Hiromi Hirata), Azusa Miura (CV: Chiaki Takahashi), Hibiki Ganaha (CV: Manami Numakura) & Ritsuko Akizuki (CV: Naomi Wakabayashi)",
   "matched_title": "Moony",
   "score": 103.0,
   "source": "youtube",
   "video_id": "J-JhzjcQ1k8"
+ },
+ "as-8027": {
+  "attempted_at": "2026-12-18T00:00:43.554285+00:00",
+  "video_id": null
  },
  "as-8028": {
   "artist": "Ritsuko Akizuki (CV: Naomi Wakabayashi)",
@@ -187,6 +655,10 @@
   "score": 103.0,
   "source": "youtube",
   "video_id": "7yJbCqiHFbU"
+ },
+ "as-8032": {
+  "attempted_at": "2026-12-18T00:00:43.554329+00:00",
+  "video_id": null
  },
  "as-8035": {
   "artist": "Mami Futami (CV: Asami Shimoda)",
@@ -258,6 +730,14 @@
   "source": "youtube",
   "video_id": "IQXr22JzbLA"
  },
+ "as-8045": {
+  "attempted_at": "2026-12-18T00:00:44.786153+00:00",
+  "video_id": null
+ },
+ "as-8046": {
+  "attempted_at": "2026-12-18T00:00:44.898572+00:00",
+  "video_id": null
+ },
  "as-8051": {
   "artist": "玉木マリ(CV:水瀬いのり)、小淵沢報瀬(CV:花澤香菜)、 三宅日向(CV:井口裕香)、白石結月(CV:早見沙織)",
   "matched_title": "One Step",
@@ -278,6 +758,34 @@
   "score": 103.0,
   "source": "youtube",
   "video_id": "26daXv3i3L8"
+ },
+ "as-8055": {
+  "attempted_at": "2026-12-18T00:00:45.347147+00:00",
+  "video_id": null
+ },
+ "as-8056": {
+  "attempted_at": "2026-12-18T00:00:45.451837+00:00",
+  "video_id": null
+ },
+ "as-8057": {
+  "attempted_at": "2026-12-18T00:00:46.767468+00:00",
+  "video_id": null
+ },
+ "as-8058": {
+  "attempted_at": "2026-12-18T00:00:47.110880+00:00",
+  "video_id": null
+ },
+ "as-8059": {
+  "attempted_at": "2026-12-18T00:00:47.176459+00:00",
+  "video_id": null
+ },
+ "as-8060": {
+  "attempted_at": "2026-12-18T00:00:47.842133+00:00",
+  "video_id": null
+ },
+ "as-8061": {
+  "attempted_at": "2026-12-18T00:00:49.248391+00:00",
+  "video_id": null
  },
  "as-8063": {
   "artist": "Miki Hoshii (CV: Akiko Hasegawa), Yayoi Takatsuki (CV: Mayako Nigo) & Ami / Mami Futami (CV: Asami Shimoda)",
@@ -335,6 +843,10 @@
   "source": "youtube",
   "video_id": "v8z-Jbf7hPM"
  },
+ "as-8093": {
+  "attempted_at": "2026-12-18T00:00:49.248409+00:00",
+  "video_id": null
+ },
  "as-8094": {
   "artist": "Azusa Miura (CV: Chiaki Takahashi) & Ritsuko Akizuki (CV: Naomi Wakabayashi)",
   "matched_title": "シャララ - Shalala",
@@ -349,6 +861,14 @@
   "source": "youtube",
   "video_id": "Lh-4UeKsM4Y"
  },
+ "as-8097": {
+  "attempted_at": "2026-12-18T00:00:49.248413+00:00",
+  "video_id": null
+ },
+ "as-8098": {
+  "attempted_at": "2026-12-18T00:00:49.600712+00:00",
+  "video_id": null
+ },
  "as-8099": {
   "artist": "Chihaya Kisaragi (CV: Asami Imai) & Yukiho Hagiwara (CV: Yurina Hase)",
   "matched_title": "Inferno",
@@ -356,12 +876,48 @@
   "source": "youtube",
   "video_id": "UNRqhgKWuXM"
  },
+ "as-8101": {
+  "attempted_at": "2026-12-18T00:00:51.191840+00:00",
+  "video_id": null
+ },
+ "as-8102": {
+  "attempted_at": "2026-12-18T00:00:51.642973+00:00",
+  "video_id": null
+ },
  "as-8103": {
   "artist": "Haruka Amami (CV: Eriko Nakamura) & Makoto Kikuchi (CV: Hiromi Hirata)",
   "matched_title": "YES♪ - Yes",
   "score": 103.0,
   "source": "youtube",
   "video_id": "POwnwMDgZMY"
+ },
+ "as-8104": {
+  "attempted_at": "2026-12-18T00:00:51.642991+00:00",
+  "video_id": null
+ },
+ "as-8105": {
+  "attempted_at": "2026-12-18T00:00:51.642997+00:00",
+  "video_id": null
+ },
+ "as-8107": {
+  "attempted_at": "2026-12-18T00:00:53.193273+00:00",
+  "video_id": null
+ },
+ "as-8112": {
+  "attempted_at": "2026-12-18T00:00:53.296141+00:00",
+  "video_id": null
+ },
+ "as-8114": {
+  "attempted_at": "2026-12-18T00:00:53.883209+00:00",
+  "video_id": null
+ },
+ "as-8115": {
+  "attempted_at": "2026-12-18T00:00:53.883227+00:00",
+  "video_id": null
+ },
+ "as-8117": {
+  "attempted_at": "2026-12-18T00:00:54.905631+00:00",
+  "video_id": null
  },
  "as-8118": {
   "artist": "Haruka Isumi (CV: Yuya Hirose)",
@@ -376,6 +932,10 @@
   "score": 103.0,
   "source": "youtube",
   "video_id": "1aJDwRXK7H4"
+ },
+ "as-8123": {
+  "attempted_at": "2026-12-18T00:00:55.063467+00:00",
+  "video_id": null
  },
  "as-8125": {
   "artist": "Kotori Otonashi (CV: Juri Takita)",
@@ -412,6 +972,10 @@
   "source": "youtube",
   "video_id": "irCfEX1htd4"
  },
+ "as-8132": {
+  "attempted_at": "2026-12-18T00:00:55.443041+00:00",
+  "video_id": null
+ },
  "as-8133": {
   "artist": "Miki Hoshii (CV: Akiko Hasegawa)",
   "matched_title": "ふるふるフューチャー☆ - Furu Furu Future",
@@ -446,6 +1010,10 @@
   "score": 103.0,
   "source": "youtube",
   "video_id": "P-F5rOv9bf8"
+ },
+ "as-8141": {
+  "attempted_at": "2026-12-18T00:00:57.649370+00:00",
+  "video_id": null
  },
  "as-8142": {
   "artist": "Chihaya Kisaragi (CV: Asami Imai), Yukiho Hagiwara (CV: Yurina Hase) & Azusa Miura (CV: Chiaki Takahashi)",
@@ -531,6 +1099,18 @@
   "source": "youtube-music",
   "video_id": "qFG7PNMkC2w"
  },
+ "sidem-11017": {
+  "attempted_at": "2026-12-18T00:01:29.163388+00:00",
+  "video_id": null
+ },
+ "sidem-11018": {
+  "attempted_at": "2026-12-18T00:01:29.325775+00:00",
+  "video_id": null
+ },
+ "sidem-11019": {
+  "attempted_at": "2026-12-18T00:01:30.435839+00:00",
+  "video_id": null
+ },
  "sidem-11020": {
   "artist": "Café Parade",
   "matched_title": "Chocolate Special",
@@ -545,6 +1125,14 @@
   "source": "youtube-music",
   "video_id": "53ZJw9iwiD8"
  },
+ "sidem-11022": {
+  "attempted_at": "2026-12-18T00:01:30.543807+00:00",
+  "video_id": null
+ },
+ "sidem-11023": {
+  "attempted_at": "2026-12-18T00:01:30.871777+00:00",
+  "video_id": null
+ },
  "sidem-11024": {
   "artist": "High×Joker",
   "matched_title": "The Radical JOKER",
@@ -558,6 +1146,14 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "5aF831VDi_I"
+ },
+ "sidem-11026": {
+  "attempted_at": "2026-12-18T00:01:31.242207+00:00",
+  "video_id": null
+ },
+ "sidem-11027": {
+  "attempted_at": "2026-12-18T00:01:32.099891+00:00",
+  "video_id": null
  },
  "sidem-11028": {
   "artist": "FRAME",
@@ -650,6 +1246,10 @@
   "source": "youtube-music",
   "video_id": "30YOlpCg3JI"
  },
+ "sidem-11041": {
+  "attempted_at": "2026-12-18T00:01:32.099908+00:00",
+  "video_id": null
+ },
  "sidem-11042": {
   "artist": "S.E.M",
   "matched_title": "Life's Side Menu!",
@@ -671,12 +1271,20 @@
   "source": "youtube-music",
   "video_id": "nrXZuQDQBhg"
  },
+ "sidem-11518": {
+  "attempted_at": "2026-12-18T00:01:32.628704+00:00",
+  "video_id": null
+ },
  "sidem-11519": {
   "artist": "Rei Kagura (CV: Yusuke Nagano), Minori Watanabe (CV: Tomohito Takatsuka), Asselin＝BB Ⅱ (CV: Makoto Furukawa), Ryo Akizuki (CV: Yuko Sanpei)",
   "matched_title": "LET'S HAVE!",
   "score": 103.0,
   "source": "youtube-music",
   "video_id": "3fYAzAt1dNI"
+ },
+ "sidem-11520": {
+  "attempted_at": "2026-12-18T00:01:33.136437+00:00",
+  "video_id": null
  },
  "sidem-11521": {
   "artist": "Hokuto Ijuin (CV: Daichi Kanbara), Kaoru Sakuraba (CV: Yuma Uchida), Natsuki Sakaki (CV: Hiroshi Watanabe), Amehiko Kuzunoha (CV: Jun Kasama)",
@@ -705,6 +1313,14 @@
   "score": 103.0,
   "source": "youtube-music",
   "video_id": "ojpde-ShjAE"
+ },
+ "sidem-11525": {
+  "attempted_at": "2026-12-18T00:01:34.155046+00:00",
+  "video_id": null
+ },
+ "sidem-11526": {
+  "attempted_at": "2026-12-18T00:01:34.157008+00:00",
+  "video_id": null
  },
  "sidem-11527": {
   "artist": "C.FIRST",
@@ -748,6 +1364,41 @@
   "source": "youtube-music",
   "video_id": "A_Fc_mkI2Cc"
  },
+ "sidem-11533": {
+  "attempted_at": "2026-12-18T00:01:34.157023+00:00",
+  "video_id": null
+ },
+ "sidem-11534": {
+  "attempted_at": "2026-12-18T00:01:35.254872+00:00",
+  "video_id": null
+ },
+ "sidem-14175": {
+  "attempted_at": "2026-12-18T00:01:35.659812+00:00",
+  "video_id": null
+ },
+ "sidem-14184": {
+  "attempted_at": "2026-12-18T00:01:36.966340+00:00",
+  "video_id": null
+ },
+ "sidem-14186": {
+  "attempted_at": "2026-12-18T00:01:36.966361+00:00",
+  "video_id": null
+ },
+ "sidem-14187": {
+  "attempted_at": "2026-12-18T00:01:37.644738+00:00",
+  "video_id": null
+ },
+ "sidem-8505": {
+  "attempted_at": "2026-12-18T00:00:57.651540+00:00",
+  "video_id": null
+ },
+ "sidem-8506": {
+  "artist": "DRAMATIC STARS",
+  "matched_title": "劇星☆戦隊ドラスターズ - Gekisei Sentai DRASTARS",
+  "score": 113.0,
+  "source": "youtube-music",
+  "video_id": "NDljBCrNrEQ"
+ },
  "sidem-8507": {
   "artist": "DRAMATIC STARS",
   "matched_title": "ハローハイドレンジア - Hello Hydrangea",
@@ -776,6 +1427,14 @@
   "source": "youtube-music",
   "video_id": "xz1lPd6Qdms"
  },
+ "sidem-8511": {
+  "attempted_at": "2026-12-18T00:00:59.688453+00:00",
+  "video_id": null
+ },
+ "sidem-8512": {
+  "attempted_at": "2026-12-18T00:00:59.688472+00:00",
+  "video_id": null
+ },
  "sidem-8513": {
   "artist": "High×Joker",
   "matched_title": "セブンデイズ・アルペジオ - Seven Days Arpeggio",
@@ -797,12 +1456,24 @@
   "source": "youtube-music",
   "video_id": "Vm2VaIvJlTk"
  },
+ "sidem-8516": {
+  "attempted_at": "2026-12-18T00:00:59.795765+00:00",
+  "video_id": null
+ },
+ "sidem-8517": {
+  "attempted_at": "2026-12-18T00:01:00.940601+00:00",
+  "video_id": null
+ },
  "sidem-8518": {
   "artist": "W",
   "matched_title": "Feeeel Gooood！ - Feeeel Gooood!",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "LzwduUxqQiQ"
+ },
+ "sidem-8519": {
+  "attempted_at": "2026-12-18T00:01:02.035382+00:00",
+  "video_id": null
  },
  "sidem-8520": {
   "artist": "F-LAGS",
@@ -817,6 +1488,18 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "S2mcm1p6b6k"
+ },
+ "sidem-8522": {
+  "attempted_at": "2026-12-18T00:01:02.035403+00:00",
+  "video_id": null
+ },
+ "sidem-8523": {
+  "attempted_at": "2026-12-18T00:01:02.035409+00:00",
+  "video_id": null
+ },
+ "sidem-8524": {
+  "attempted_at": "2026-12-18T00:01:03.021601+00:00",
+  "video_id": null
  },
  "sidem-8525": {
   "artist": "Jupiter",
@@ -846,6 +1529,14 @@
   "source": "youtube-music",
   "video_id": "kDO1eXhZVJo"
  },
+ "sidem-8529": {
+  "attempted_at": "2026-12-18T00:01:03.096451+00:00",
+  "video_id": null
+ },
+ "sidem-8530": {
+  "attempted_at": "2026-12-18T00:01:03.096465+00:00",
+  "video_id": null
+ },
  "sidem-8531": {
   "artist": "Café Parade",
   "matched_title": "Dear you, Cheers!!",
@@ -859,6 +1550,10 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "ApBduH9NJl4"
+ },
+ "sidem-8533": {
+  "attempted_at": "2026-12-18T00:01:03.997485+00:00",
+  "video_id": null
  },
  "sidem-8534": {
   "artist": "C.FIRST",
@@ -901,6 +1596,10 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "PRgKY3l8UBA"
+ },
+ "sidem-8540": {
+  "attempted_at": "2026-12-18T00:01:04.686368+00:00",
+  "video_id": null
  },
  "sidem-8541": {
   "artist": "Kirio Nekoyanagi (CV: Daiki Yamashita)",
@@ -972,12 +1671,20 @@
   "source": "youtube-music",
   "video_id": "Bf4tSurwqv4"
  },
+ "sidem-8551": {
+  "attempted_at": "2026-12-18T00:01:04.800476+00:00",
+  "video_id": null
+ },
  "sidem-8552": {
   "artist": "Kanon Himeno (CV: Ayumu Murase)",
   "matched_title": "ぽっぷこーん・くろーぜっと！ - Popcorn Closet!",
   "score": 103.0,
   "source": "youtube-music",
   "video_id": "u2k1lgPTALk"
+ },
+ "sidem-8553": {
+  "attempted_at": "2026-12-18T00:01:04.800491+00:00",
+  "video_id": null
  },
  "sidem-8554": {
   "artist": "Rui Maita (CV: Junya Enoki)",
@@ -999,6 +1706,10 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "ldaQpMNJRL8"
+ },
+ "sidem-8557": {
+  "attempted_at": "2026-12-18T00:01:05.774237+00:00",
+  "video_id": null
  },
  "sidem-8558": {
   "artist": "Chris Koron (CV: Wataru Komada)",
@@ -1301,6 +2012,10 @@
   "source": "youtube-music",
   "video_id": "HB47hmnGkc8"
  },
+ "sidem-8601": {
+  "attempted_at": "2026-12-18T00:01:06.269215+00:00",
+  "video_id": null
+ },
  "sidem-8602": {
   "artist": "Takeru Taiga (CV: Junta Terashima)",
   "matched_title": "Resolution",
@@ -1321,6 +2036,22 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "nwKe4_xT0l0"
+ },
+ "sidem-8605": {
+  "attempted_at": "2026-12-18T00:01:06.928072+00:00",
+  "video_id": null
+ },
+ "sidem-8606": {
+  "attempted_at": "2026-12-18T00:01:06.989037+00:00",
+  "video_id": null
+ },
+ "sidem-8607": {
+  "attempted_at": "2026-12-18T00:01:07.785295+00:00",
+  "video_id": null
+ },
+ "sidem-8608": {
+  "attempted_at": "2026-12-18T00:01:07.972225+00:00",
+  "video_id": null
  },
  "sidem-8609": {
   "artist": "Jupiter",
@@ -1384,6 +2115,14 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "okCykUN8mIE"
+ },
+ "sidem-8618": {
+  "attempted_at": "2026-12-18T00:01:08.859334+00:00",
+  "video_id": null
+ },
+ "sidem-8619": {
+  "attempted_at": "2026-12-18T00:01:08.859353+00:00",
+  "video_id": null
  },
  "sidem-8620": {
   "artist": "F-LAGS",
@@ -1469,6 +2208,14 @@
   "source": "youtube-music",
   "video_id": "w-TSc_J63Sw"
  },
+ "sidem-8632": {
+  "attempted_at": "2026-12-18T00:01:09.716257+00:00",
+  "video_id": null
+ },
+ "sidem-8633": {
+  "attempted_at": "2026-12-18T00:01:10.016835+00:00",
+  "video_id": null
+ },
  "sidem-8634": {
   "artist": "Altessimo",
   "matched_title": "Infinite Octave!",
@@ -1482,6 +2229,22 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "G7DE6I_PZdI"
+ },
+ "sidem-8636": {
+  "attempted_at": "2026-12-18T00:01:10.367436+00:00",
+  "video_id": null
+ },
+ "sidem-8637": {
+  "attempted_at": "2026-12-18T00:01:10.374803+00:00",
+  "video_id": null
+ },
+ "sidem-8638": {
+  "attempted_at": "2026-12-18T00:01:11.487355+00:00",
+  "video_id": null
+ },
+ "sidem-8639": {
+  "attempted_at": "2026-12-18T00:01:11.674373+00:00",
+  "video_id": null
  },
  "sidem-8640": {
   "artist": "315 STARS (Intelligence Version)",
@@ -1574,6 +2337,10 @@
   "source": "youtube-music",
   "video_id": "uD0_W-XAueU"
  },
+ "sidem-8653": {
+  "attempted_at": "2026-12-18T00:01:12.213096+00:00",
+  "video_id": null
+ },
  "sidem-8654": {
   "artist": "S.E.M",
   "matched_title": "Happy's Birthday",
@@ -1630,6 +2397,10 @@
   "source": "youtube-music",
   "video_id": "u58n6q7dJ7k"
  },
+ "sidem-8662": {
+  "attempted_at": "2026-12-18T00:01:12.213115+00:00",
+  "video_id": null
+ },
  "sidem-8663": {
   "artist": "Beit",
   "matched_title": "Secret Ornament",
@@ -1665,12 +2436,24 @@
   "source": "youtube-music",
   "video_id": "J7YqFyXSi9k"
  },
+ "sidem-8668": {
+  "attempted_at": "2026-12-18T00:01:14.090612+00:00",
+  "video_id": null
+ },
+ "sidem-8669": {
+  "attempted_at": "2026-12-18T00:01:14.090631+00:00",
+  "video_id": null
+ },
  "sidem-8670": {
   "artist": "Beit",
   "matched_title": "Avenue Illusion!",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "NCwjzSvEoJY"
+ },
+ "sidem-8671": {
+  "attempted_at": "2026-12-18T00:01:15.394834+00:00",
+  "video_id": null
  },
  "sidem-8672": {
   "artist": "Jupiter",
@@ -1679,12 +2462,24 @@
   "source": "youtube-music",
   "video_id": "VfYcogV7aqo"
  },
+ "sidem-8673": {
+  "attempted_at": "2026-12-18T00:01:15.394850+00:00",
+  "video_id": null
+ },
  "sidem-8674": {
   "artist": "High×Joker",
   "matched_title": "SEASON IN THE FIVE",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "wbKds3J3rMU"
+ },
+ "sidem-8675": {
+  "attempted_at": "2026-12-18T00:01:15.575085+00:00",
+  "video_id": null
+ },
+ "sidem-8676": {
+  "attempted_at": "2026-12-18T00:01:15.857327+00:00",
+  "video_id": null
  },
  "sidem-8677": {
   "artist": "Altessimo",
@@ -1707,6 +2502,10 @@
   "source": "youtube-music",
   "video_id": "YpCKjHP1Xfw"
  },
+ "sidem-8680": {
+  "attempted_at": "2026-12-18T00:01:17.177050+00:00",
+  "video_id": null
+ },
  "sidem-8681": {
   "artist": "Legenders",
   "matched_title": "Make New Legend",
@@ -1728,12 +2527,20 @@
   "source": "youtube-music",
   "video_id": "v31yVm24lJ0"
  },
+ "sidem-8684": {
+  "attempted_at": "2026-12-18T00:01:17.177070+00:00",
+  "video_id": null
+ },
  "sidem-8685": {
   "artist": "Café Parade",
   "matched_title": "Present For You!!!!! ～A day in the café～ - Present For You!!!!!: A day in the café",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "PnG4Lc-zgAQ"
+ },
+ "sidem-8686": {
+  "attempted_at": "2026-12-18T00:01:17.360933+00:00",
+  "video_id": null
  },
  "sidem-8687": {
   "artist": "Kaoru Sakuraba (CV: Yuma Uchida), Genbu Kurono (CV: Toshinari Fukamachi), Kazuki Tsukumo (CV: Tatsuya Tokutake)",
@@ -1755,6 +2562,14 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "5Cwe9__6Ajo"
+ },
+ "sidem-8690": {
+  "attempted_at": "2026-12-18T00:01:17.360949+00:00",
+  "video_id": null
+ },
+ "sidem-8691": {
+  "attempted_at": "2026-12-18T00:01:18.869087+00:00",
+  "video_id": null
  },
  "sidem-8692": {
   "artist": "315 ALLSTARS",
@@ -1798,6 +2613,14 @@
   "source": "youtube-music",
   "video_id": "KOwZa0V_Rq0"
  },
+ "sidem-8698": {
+  "attempted_at": "2026-12-18T00:01:19.338770+00:00",
+  "video_id": null
+ },
+ "sidem-8699": {
+  "attempted_at": "2026-12-18T00:01:19.338789+00:00",
+  "video_id": null
+ },
  "sidem-8700": {
   "artist": "Pierre (CV: Shun Horie), Kyosuke Aoi (CV: Yoshitaka Yamaya), Kuro Kiyosumi (CV: Yuya Nakada), Natsuki Sakaki (CV: Hiroshi Watanabe)",
   "matched_title": "Purely&Kindly",
@@ -1811,6 +2634,10 @@
   "score": 103.0,
   "source": "youtube-music",
   "video_id": "iI5bUeOXjrA"
+ },
+ "sidem-8702": {
+  "attempted_at": "2026-12-18T00:01:19.338794+00:00",
+  "video_id": null
  },
  "sidem-8703": {
   "artist": "Saki Mizushima (CV: Daiki Kobayashi), Kanon Himeno (CV: Ayumu Murase), Rui Maita (CV: Junya Enoki)",
@@ -1868,6 +2695,10 @@
   "source": "youtube-music",
   "video_id": "Xp3YhU4VWw8"
  },
+ "sidem-8711": {
+  "attempted_at": "2026-12-18T00:01:21.027966+00:00",
+  "video_id": null
+ },
  "sidem-8712": {
   "artist": "Producer (CV: Kaito Ishikawa), Ken Yamamura (CV: Kengo Kawanishi), Takashi Saito (CV: Fumihiko Tachiki)",
   "matched_title": "嗚呼、情熱に星は輝く ～315プロダクション社歌～ - Ah, Jonetsu ni Hoshi wa Kagayaku: 315 Production Company Song",
@@ -1875,12 +2706,40 @@
   "source": "youtube-music",
   "video_id": "8a2JPD_8iOY"
  },
+ "sidem-8713": {
+  "attempted_at": "2026-12-18T00:01:21.027985+00:00",
+  "video_id": null
+ },
+ "sidem-8714": {
+  "attempted_at": "2026-12-18T00:01:21.092438+00:00",
+  "video_id": null
+ },
+ "sidem-8715": {
+  "attempted_at": "2026-12-18T00:01:21.092452+00:00",
+  "video_id": null
+ },
+ "sidem-8716": {
+  "attempted_at": "2026-12-18T00:01:22.559323+00:00",
+  "video_id": null
+ },
+ "sidem-8717": {
+  "attempted_at": "2026-12-18T00:01:22.996159+00:00",
+  "video_id": null
+ },
+ "sidem-8718": {
+  "attempted_at": "2026-12-18T00:01:22.996178+00:00",
+  "video_id": null
+ },
  "sidem-8719": {
   "artist": "FRAME",
   "matched_title": "Swing Your Leaves",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "Fti-_m2jY3g"
+ },
+ "sidem-8720": {
+  "attempted_at": "2026-12-18T00:01:22.996184+00:00",
+  "video_id": null
  },
  "sidem-8721": {
   "artist": "F-LAGS",
@@ -1909,6 +2768,13 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "n0wkFUUk08s"
+ },
+ "sidem-8725": {
+  "artist": "Café Parade, Altessimo, Legenders",
+  "matched_title": "Eternal Fantasia",
+  "score": 113.0,
+  "source": "youtube-music",
+  "video_id": "us7Dw4_Pt70"
  },
  "sidem-8726": {
   "artist": "Jupiter",
@@ -1944,6 +2810,13 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "fNIfJq_kdqI"
+ },
+ "sidem-8731": {
+  "artist": "DRAMATIC STARS, Beit",
+  "matched_title": "冬の日のエトランゼ - Fuyu no Hi no etranger",
+  "score": 113.0,
+  "source": "youtube-music",
+  "video_id": "2PFvDl91RLw"
  },
  "sidem-8732": {
   "artist": "W",
@@ -2022,6 +2895,13 @@
   "source": "youtube-music",
   "video_id": "wWj7l73PbGE"
  },
+ "sidem-8743": {
+  "artist": "DRAMATIC STARS, S.E.M, Jupiter",
+  "matched_title": "流星PARADE - Ryusei PARADE",
+  "score": 113.0,
+  "source": "youtube-music",
+  "video_id": "4P9kgD-pc_Y"
+ },
  "sidem-8744": {
   "artist": "Jun Fuyumi (CV: Takuma Nagatsuka)",
   "matched_title": "Genuine feelings",
@@ -2070,6 +2950,10 @@
   "score": 103.0,
   "source": "youtube-music",
   "video_id": "pFva87pGRJw"
+ },
+ "sidem-8751": {
+  "attempted_at": "2026-12-18T00:01:24.621912+00:00",
+  "video_id": null
  },
  "sidem-8752": {
   "artist": "Natsuki Sakaki (CV: Hiroshi Watanabe)",
@@ -2323,12 +3207,20 @@
   "source": "youtube-music",
   "video_id": "CUJL1mP6aTQ"
  },
+ "sidem-8788": {
+  "attempted_at": "2026-12-18T00:01:25.196731+00:00",
+  "video_id": null
+ },
  "sidem-8789": {
   "artist": "Legenders",
   "matched_title": "String of Fate",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "Fp4r6fZi__E"
+ },
+ "sidem-8790": {
+  "attempted_at": "2026-12-18T00:01:25.576047+00:00",
+  "video_id": null
  },
  "sidem-8791": {
   "artist": "F-LAGS",
@@ -2393,12 +3285,24 @@
   "source": "youtube-music",
   "video_id": "UDE0Mz3lJQA"
  },
+ "sidem-8800": {
+  "attempted_at": "2026-12-18T00:01:25.709666+00:00",
+  "video_id": null
+ },
+ "sidem-8801": {
+  "attempted_at": "2026-12-18T00:01:26.668803+00:00",
+  "video_id": null
+ },
  "sidem-8802": {
   "artist": "Altessimo",
   "matched_title": "Never end「Opus」 - Never end \"Opus\"",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "ZhiKU3P8iYc"
+ },
+ "sidem-8803": {
+  "attempted_at": "2026-12-18T00:01:27.047389+00:00",
+  "video_id": null
  },
  "sidem-8804": {
   "artist": "DRAMATIC STARS",
@@ -2421,12 +3325,24 @@
   "source": "youtube-music",
   "video_id": "abcWq0ZKF9w"
  },
+ "sidem-8807": {
+  "attempted_at": "2026-12-18T00:01:27.284004+00:00",
+  "video_id": null
+ },
  "sidem-8808": {
   "artist": "Café Parade",
   "matched_title": "Café Parade!",
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "Nhc3PJZivac"
+ },
+ "sidem-8809": {
+  "attempted_at": "2026-12-18T00:01:27.778202+00:00",
+  "video_id": null
+ },
+ "sidem-8810": {
+  "attempted_at": "2026-12-18T00:01:28.572514+00:00",
+  "video_id": null
  },
  "sidem-8811": {
   "artist": "FRAME",
@@ -2441,6 +3357,10 @@
   "score": 113.0,
   "source": "youtube-music",
   "video_id": "SEcpIbcbHaA"
+ },
+ "sidem-8813": {
+  "attempted_at": "2026-12-18T00:01:29.163369+00:00",
+  "video_id": null
  },
  "sidem-8814": {
   "artist": "S.E.M",
