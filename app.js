@@ -27,6 +27,7 @@ let pickTwo = false;        // 2曲選ぶ toggle
 let firstPick = null;       // song id chosen as 1st in pick-two mode
 let lastSetKey = "";
 let sharedIds = null;
+let lastActionAt = 0; // double-tap guard
 
 function freshState() {
   return { version: 2, ratings: {}, unknown: [], matches: 0, goal: 30,
@@ -257,6 +258,7 @@ function applyVirtual(id, opponentMu, score, weight) {
 }
 
 function finishRound() {
+  lastActionAt = Date.now();
   state.matches += 1;
   firstPick = null;
   saveState();
@@ -264,6 +266,8 @@ function finishRound() {
 }
 
 function chooseSong(song) {
+  if (Date.now() - lastActionAt < 400) return; // ignore double-tap spillover
+  if (firstPick === song.id) return; // same card again: still waiting for 2nd
   const ids = currentSet.map((s) => s.id);
   if (currentPhase === "four" && pickTwo && !firstPick) {
     firstPick = song.id;
@@ -281,6 +285,7 @@ function chooseSong(song) {
 }
 
 function dropAll() {
+  if (Date.now() - lastActionAt < 400) return;
   const ids = currentSet.map((s) => s.id);
   state.undo = snapshot(ids);
   const theta = borderMu(sortedPool());
@@ -294,6 +299,7 @@ function dropAll() {
 }
 
 function bothLike() {
+  if (Date.now() - lastActionAt < 400) return;
   // Pair phase only: draw update plus a bonus win vs the median.
   const ids = currentSet.map((s) => s.id);
   state.undo = snapshot(ids);
