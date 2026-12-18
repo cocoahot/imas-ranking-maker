@@ -1,35 +1,71 @@
 "use strict";
 
-const STORAGE_KEY = "imas-ranking-maker-v1";
-const INITIAL_RATING = 1500;
-const K_FACTOR = 32;
+// Single-engine ranking: Glicko-2-compatible state (mu, sigma) with
+// Plackett-Luce updates for multi-song picks. 4-song rounds narrow the
+// field, then 2-song battles settle the top. See SPEC.md (2026-12-19).
+
+const STORAGE_KEY = "imas-ranking-maker-v2";
+const LEGACY_KEY = "imas-ranking-maker-v1";
+const INITIAL_MU = 1500;
+const INITIAL_SIGMA = 350;
+const MIN_SIGMA = 65;
+const SEED_MU = 1750;
+const SEED_SIGMA = 200;
+const Q = Math.log(10) / 400;
+const UPDATE_SCALE = 0.55; // keep an early win from jumping too far
 const BRAND_COLORS = {
-  as: "#e9548c",
-  cg: "#2a9df4",
-  ml: "#f7c948",
-  sidem: "#37b24d",
-  sc: "#9775fa",
-  gakuen: "#ff922b",
-  "876": "#20c997",
-  joint: "#868e96",
+  as: "#e9548c", cg: "#2a9df4", ml: "#f7c948", sidem: "#37b24d",
+  sc: "#9775fa", gakuen: "#ff922b", "876": "#20c997", joint: "#868e96",
 };
 
 let songs = [];
 let songById = new Map();
 let state = loadState();
-let currentPair = null;
-let lastPairKey = "";
+let currentSet = null;      // songs currently shown (4 or 2)
+let currentPhase = "four";  // "four" | "pair"
+let pickTwo = false;        // 2曲選ぶ toggle
+let firstPick = null;       // song id chosen as 1st in pick-two mode
+let lastSetKey = "";
 let sharedIds = null;
+
+function freshState() {
+  return { version: 2, ratings: {}, unknown: [], matches: 0, goal: 30,
+    phaseMode: "auto", seeded: [], undo: null };
+}
+
+function migrateLegacy(parsed) {
+  const next = freshState();
+  next.unknown = Array.isArray(parsed.unknown) ? parsed.unknown : [];
+  next.matches = parsed.matches || 0;
+  for (const [id, rec] of Object.entries(parsed.ratings || {})) {
+    const m = rec.m || 0;
+    next.ratings[id] = {
+      mu: typeof rec.r === "number" ? rec.r : INITIAL_MU,
+      sigma: Math.max(MIN_SIGMA, INITIAL_SIGMA / Math.sqrt(1 + 0.5 * m)),
+      m, w: rec.w || 0, l: rec.l || 0, d: rec.d || 0,
+    };
+  }
+  return next;
+}
 
 function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (parsed && parsed.ratings && Array.isArray(parsed.unknown)) return parsed;
+      if (parsed && parsed.version === 2 && parsed.ratings) return parsed;
     }
-  } catch (e) { /* fall through to fresh state */ }
-  return { ratings: {}, unknown: [], matches: 0, undo: null };
+    const legacy = localStorage.getItem(LEGACY_KEY);
+    if (legacy) {
+      const parsed = JSON.parse(legacy);
+      if (parsed && parsed.ratings) {
+        const migrated = migrateLegacy(parsed);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+        return migrated;
+      }
+    }
+  } catch (e) { /* fall through */ }
+  return freshState();
 }
 
 function saveState() {
@@ -38,20 +74,18 @@ function saveState() {
 
 function record(id) {
   if (!state.ratings[id]) {
-    state.ratings[id] = { r: INITIAL_RATING, m: 0, w: 0, l: 0, d: 0 };
+    state.ratings[id] = { mu: INITIAL_MU, sigma: INITIAL_SIGMA, m: 0, w: 0, l: 0, d: 0 };
   }
   return state.ratings[id];
 }
-
-function ratingOf(id) {
-  const rec = state.ratings[id];
-  return rec ? rec.r : INITIAL_RATING;
+function peek(id) {
+  return state.ratings[id] || { mu: INITIAL_MU, sigma: INITIAL_SIGMA, m: 0, w: 0, l: 0, d: 0 };
 }
-
-function matchesOf(id) {
-  const rec = state.ratings[id];
-  return rec ? rec.m : 0;
-}
+const muOf = (id) => peek(id).mu;
+const sigmaOf = (id) => peek(id).sigma;
+const matchesOf = (id) => peek(id).m;
+const ucbOf = (id) => muOf(id) + 2 * sigmaOf(id);
+const lcbOf = (id) => muOf(id) - 2 * sigmaOf(id);
 
 function singerText(song) {
   if (song.members && song.members.length && song.members.length <= 5) {
@@ -70,72 +104,225 @@ function pool() {
   return songs.filter((s) => !unknown.has(s.id) && (!brand || s.category === brand));
 }
 
-function pickRandom(list) {
-  return list[Math.floor(Math.random() * list.length)];
+function goalK() {
+  return state.goal > 0 ? state.goal : 100; // じっくり全曲 uses a wide border
 }
 
-function nextPair() {
-  const candidates = pool();
-  if (candidates.length < 2) return null;
-  for (let attempt = 0; attempt < 30; attempt++) {
-    const minMatches = Math.min(...candidates.map((s) => matchesOf(s.id)));
-    let a, b;
-    if (minMatches < 3) {
-      // Coverage phase: prioritise songs with few matches so every song
-      // gets played (and unknown songs get filtered out) early.
-      const lowA = candidates.filter((s) => matchesOf(s.id) <= minMatches + 1);
-      a = pickRandom(lowA);
-      const sorted = [...candidates].sort((x, y) => matchesOf(x.id) - matchesOf(y.id));
-      const lowB = sorted.slice(0, Math.max(10, Math.floor(sorted.length / 4))).filter((s) => s.id !== a.id);
-      b = pickRandom(lowB);
-    } else {
-      // Rating phase: pair songs with close ratings for sharper separation.
-      a = pickRandom(candidates);
-      const near = [...candidates]
-        .filter((s) => s.id !== a.id)
-        .sort((x, y) => Math.abs(ratingOf(x.id) - ratingOf(a.id)) - Math.abs(ratingOf(y.id) - ratingOf(a.id)))
-        .slice(0, 30);
-      b = pickRandom(near);
-    }
-    const key = [a.id, b.id].sort().join("|");
-    if (key !== lastPairKey || attempt === 29) {
-      lastPairKey = key;
-      return Math.random() < 0.5 ? [a, b] : [b, a];
-    }
+function sortedPool() {
+  return [...pool()].sort((a, b) => muOf(b.id) - muOf(a.id));
+}
+
+function borderMu(sorted) {
+  const k = Math.min(goalK(), Math.max(1, sorted.length - 1));
+  return sorted.length ? muOf(sorted[k - 1].id) : INITIAL_MU;
+}
+
+function candidateCount(sorted) {
+  const theta = borderMu(sorted);
+  return sorted.filter((s) => ucbOf(s.id) >= theta).length;
+}
+
+function certainty(sorted) {
+  const k = Math.min(goalK(), sorted.length);
+  if (k < 1 || sorted.length <= k) return 100;
+  const inside = sorted.slice(0, k);
+  const outside = sorted.slice(k);
+  let resolved = 0;
+  for (const s of inside) {
+    if (outside.every((o) => lcbOf(s.id) > ucbOf(o.id))) resolved += 1;
   }
-  return null;
+  // Softer measure: share of border pairs already separated.
+  const borderIn = inside[inside.length - 1];
+  const separated = outside.filter((o) => lcbOf(borderIn.id) > ucbOf(o.id)).length;
+  const pairShare = outside.length ? separated / outside.length : 1;
+  return Math.round(100 * (0.5 * (resolved / k) + 0.5 * pairShare));
+}
+
+function decidePhase(sorted) {
+  if (state.phaseMode === "four" || state.phaseMode === "pair") return state.phaseMode;
+  if (sorted.length <= 4) return "pair";
+  const playedShare = sorted.filter((s) => matchesOf(s.id) > 0).length / sorted.length;
+  if (candidateCount(sorted) <= 2 * goalK() && state.matches >= 20) return "pair";
+  if (playedShare >= 0.8 && candidateCount(sorted) <= 3 * goalK()) return "pair";
+  return "four";
+}
+
+function pickRandom(list) {
+  return list.length ? list[Math.floor(Math.random() * list.length)] : null;
+}
+
+function nextSet() {
+  const sorted = sortedPool();
+  if (sorted.length < 2) return null;
+  currentPhase = decidePhase(sorted);
+  const size = currentPhase === "pair" ? 2 : Math.min(4, sorted.length);
+  const k = goalK();
+  const theta = borderMu(sorted);
+  const chosen = [];
+  const used = new Set();
+  const take = (song) => {
+    if (song && !used.has(song.id) && chosen.length < size) {
+      used.add(song.id); chosen.push(song);
+    }
+  };
+
+  if (currentPhase === "pair") {
+    const roll = Math.random();
+    const boundary = sorted.slice(Math.max(0, k - 15), k + 25);
+    const discovery = sorted.filter((s) => matchesOf(s.id) === 0 || sigmaOf(s.id) > 250);
+    const top = sorted.slice(0, Math.min(20, sorted.length));
+    if (roll < 0.7) {
+      take(pickRandom(boundary)); take(pickRandom(boundary));
+    } else if (roll < 0.9) {
+      take(pickRandom(discovery.length ? discovery : boundary));
+      take(pickRandom(boundary));
+    } else {
+      take(pickRandom(top)); take(pickRandom(top));
+    }
+  } else {
+    // Role slots: 2 boundary, 1 discovery, 1 anchor.
+    const boundary = sorted
+      .filter((s) => Math.abs(muOf(s.id) - theta) < 250 || ucbOf(s.id) >= theta)
+      .slice(0, Math.max(40, 3 * k));
+    const discovery = sorted.filter((s) => matchesOf(s.id) === 0);
+    const anchorPool = sorted.slice(0, Math.max(30, Math.floor(sorted.length / 3)));
+    take(pickRandom(boundary));
+    take(pickRandom(boundary));
+    take(pickRandom(discovery.length ? discovery : boundary));
+    take(pickRandom(anchorPool));
+  }
+  // Fill any gaps from near the border, then anywhere.
+  const near = [...sorted].sort((a, b) =>
+    Math.abs(muOf(a.id) - theta) - Math.abs(muOf(b.id) - theta));
+  for (const s of near) { if (chosen.length >= size) break; take(s); }
+  for (const s of sorted) { if (chosen.length >= size) break; take(s); }
+
+  const key = chosen.map((s) => s.id).sort().join("|");
+  if (key === lastSetKey && sorted.length > size) return nextSet();
+  lastSetKey = key;
+  // Shuffle display order so position carries no signal.
+  for (let i = chosen.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [chosen[i], chosen[j]] = [chosen[j], chosen[i]];
+  }
+  return chosen;
 }
 
 function snapshot(ids) {
   const snap = { ratings: {}, unknown: [...state.unknown], matches: state.matches,
-    pair: currentPair ? currentPair.map((s) => s.id) : null };
+    seeded: [...state.seeded],
+    set: currentSet ? currentSet.map((s) => s.id) : null, phase: currentPhase };
   for (const id of ids) {
     snap.ratings[id] = state.ratings[id] ? { ...state.ratings[id] } : null;
   }
   return snap;
 }
 
-function applyResult(winnerId, loserId, isDraw) {
-  const ids = [winnerId, loserId];
-  state.undo = snapshot(ids);
-  const w = record(winnerId);
-  const l = record(loserId);
-  const expectedW = 1 / (1 + Math.pow(10, (l.r - w.r) / 400));
-  const scoreW = isDraw ? 0.5 : 1;
-  const delta = K_FACTOR * (scoreW - expectedW);
-  w.r += delta;
-  l.r -= delta;
-  w.m += 1;
-  l.m += 1;
-  if (isDraw) { w.d += 1; l.d += 1; } else { w.w += 1; l.l += 1; }
+function gFactor(sigmaOthers) {
+  return 1 / Math.sqrt(1 + (3 * Q * Q * sigmaOthers * sigmaOthers) / (Math.PI * Math.PI));
+}
+
+// Plackett-Luce update: winnerId chosen from ids. With 2 songs this is the
+// ordinary Glicko update; with more, losers are penalised gently (their
+// expected share was only 1/k).
+function applyPick(ids, winnerId) {
+  const weights = ids.map((id) => Math.pow(10, muOf(id) / 400));
+  const total = weights.reduce((a, b) => a + b, 0);
+  ids.forEach((id, i) => {
+    const rec = record(id);
+    const p = weights[i] / total;
+    const others = ids.filter((x) => x !== id);
+    const sigmaOthers = others.length
+      ? Math.sqrt(others.reduce((a, x) => a + sigmaOf(x) ** 2, 0) / others.length)
+      : INITIAL_SIGMA;
+    const g = gFactor(sigmaOthers);
+    const denom = 1 / (rec.sigma ** 2) + Q * Q * g * g * p * (1 - p);
+    const y = id === winnerId ? 1 : 0;
+    rec.mu += UPDATE_SCALE * (Q * g * (y - p)) / denom;
+    rec.sigma = Math.max(MIN_SIGMA, Math.sqrt(1 / denom));
+    rec.m += 1;
+    if (y) rec.w += 1; else rec.l += 1;
+  });
+}
+
+// Virtual-opponent update (border penalty / median bonus).
+function applyVirtual(id, opponentMu, score, weight) {
+  const rec = record(id);
+  const p = 1 / (1 + Math.pow(10, (opponentMu - rec.mu) / 400));
+  const g = gFactor(120);
+  const denom = 1 / (rec.sigma ** 2) + weight * Q * Q * g * g * p * (1 - p);
+  rec.mu += UPDATE_SCALE * weight * (Q * g * (score - p)) / denom;
+  rec.sigma = Math.max(MIN_SIGMA, Math.sqrt(1 / denom));
+  rec.m += 1;
+}
+
+function finishRound() {
   state.matches += 1;
+  firstPick = null;
   saveState();
+  renderBattle();
+}
+
+function chooseSong(song) {
+  const ids = currentSet.map((s) => s.id);
+  if (currentPhase === "four" && pickTwo && !firstPick) {
+    firstPick = song.id;
+    renderBattle(currentSet);
+    return;
+  }
+  state.undo = snapshot(ids);
+  if (currentPhase === "four" && pickTwo && firstPick && firstPick !== song.id) {
+    applyPick(ids, firstPick);
+    applyPick(ids.filter((id) => id !== firstPick), song.id);
+  } else {
+    applyPick(ids, song.id);
+  }
+  finishRound();
+}
+
+function dropAll() {
+  const ids = currentSet.map((s) => s.id);
+  state.undo = snapshot(ids);
+  const theta = borderMu(sortedPool());
+  for (const id of ids) {
+    applyVirtual(id, theta, 0, 1.5);
+    const rec = record(id);
+    rec.sigma = Math.max(MIN_SIGMA, rec.sigma * 0.7);
+    rec.l += 1;
+  }
+  finishRound();
+}
+
+function bothLike() {
+  // Pair phase only: draw update plus a bonus win vs the median.
+  const ids = currentSet.map((s) => s.id);
+  state.undo = snapshot(ids);
+  const sorted = sortedPool();
+  const medianMu = sorted.length ? muOf(sorted[Math.floor(sorted.length / 2)].id) : INITIAL_MU;
+  for (const id of ids) {
+    const other = ids.find((x) => x !== id);
+    const rec = record(id);
+    const p = 1 / (1 + Math.pow(10, (muOf(other) - rec.mu) / 400));
+    const g = gFactor(sigmaOf(other));
+    const denom = 1 / (rec.sigma ** 2) + Q * Q * g * g * p * (1 - p);
+    rec.mu += UPDATE_SCALE * (Q * g * (0.5 - p)) / denom;
+    rec.sigma = Math.max(MIN_SIGMA, Math.sqrt(1 / denom));
+    rec.d += 1;
+    applyVirtual(id, medianMu, 1, 1);
+  }
+  finishRound();
 }
 
 function markUnknown(id) {
   state.undo = snapshot([id]);
   if (!state.unknown.includes(id)) state.unknown.push(id);
+  if (firstPick === id) firstPick = null;
   saveState();
+  // Replace just that slot so the round continues.
+  const rest = currentSet.filter((s) => s.id !== id);
+  const candidates = pool().filter((s) => !rest.some((r) => r.id === s.id));
+  const replacement = pickRandom(candidates.slice(0, 200));
+  renderBattle(replacement ? [...rest, replacement] : rest.length >= 2 ? rest : null);
 }
 
 function undoLast() {
@@ -146,39 +333,45 @@ function undoLast() {
   }
   state.unknown = state.undo.unknown;
   state.matches = state.undo.matches;
-  const pairIds = state.undo.pair;
+  state.seeded = state.undo.seeded || state.seeded;
+  const setIds = state.undo.set;
+  currentPhase = state.undo.phase || currentPhase;
   state.undo = null;
+  firstPick = null;
   saveState();
-  const pair = pairIds ? pairIds.map((id) => songById.get(id)).filter(Boolean) : null;
-  renderBattle(pair && pair.length === 2 ? pair : null);
+  const set = setIds ? setIds.map((id) => songById.get(id)).filter(Boolean) : null;
+  renderBattle(set && set.length >= 2 ? set : null);
 }
 
-function renderCard(el, song, opponent) {
+function renderCard(el, song) {
   el.style.setProperty("--brand", BRAND_COLORS[song.category] || "#e9548c");
+  el.classList.toggle("picked-first", firstPick === song.id);
   el.innerHTML = "";
+  const main = document.createElement("button");
+  main.type = "button";
+  main.className = "card-main";
   const brand = document.createElement("span");
   brand.className = "brand";
   brand.textContent = song.brand;
-  const title = document.createElement("h2");
-  title.textContent = song.title;
-  const singer = document.createElement("p");
+  const title = document.createElement("span");
+  title.className = "card-title";
+  title.textContent = (firstPick === song.id ? "1位： " : "") + song.title;
+  const singer = document.createElement("span");
   singer.className = "singer";
   singer.textContent = singerText(song);
-  const credits = document.createElement("p");
-  credits.className = "credits";
-  const creditParts = [];
-  if (song.lyricist) creditParts.push("作詞 " + song.lyricist);
-  if (song.composer) creditParts.push("作曲 " + song.composer);
-  credits.textContent = creditParts.join(" ／ ");
+  main.append(brand, title, singer);
+  main.addEventListener("click", () => chooseSong(song));
 
+  const side = document.createElement("div");
+  side.className = "card-side";
   const playerSlot = document.createElement("div");
-  const sub = document.createElement("div");
-  sub.className = "sub-actions";
-
+  playerSlot.className = "player-slot";
   if (song.video_id) {
     const play = document.createElement("button");
     play.type = "button";
-    play.textContent = "▶ 試聴する";
+    play.className = "icon-btn";
+    play.textContent = "▶";
+    play.title = "試聴する";
     play.addEventListener("click", () => {
       const iframe = document.createElement("iframe");
       iframe.className = "player";
@@ -188,87 +381,92 @@ function renderCard(el, song, opponent) {
       playerSlot.replaceChildren(iframe);
       play.remove();
     });
-    sub.appendChild(play);
+    side.appendChild(play);
   } else {
     const search = document.createElement("a");
+    search.className = "icon-btn";
     search.href = "https://www.youtube.com/results?search_query=" +
       encodeURIComponent(song.title + " アイドルマスター");
     search.target = "_blank";
     search.rel = "noopener";
-    search.textContent = "▶ 試聴を探す";
-    sub.appendChild(search);
+    search.textContent = "▶";
+    search.title = "試聴を探す";
+    side.appendChild(search);
   }
-
   const unknownBtn = document.createElement("button");
   unknownBtn.type = "button";
-  unknownBtn.textContent = "知らない";
-  unknownBtn.addEventListener("click", () => {
-    markUnknown(song.id);
-    renderBattle();
-  });
-  sub.appendChild(unknownBtn);
+  unknownBtn.className = "icon-btn";
+  unknownBtn.textContent = "✕";
+  unknownBtn.title = "知らない（候補から外す）";
+  unknownBtn.addEventListener("click", () => markUnknown(song.id));
+  side.appendChild(unknownBtn);
 
-  const dbLink = document.createElement("a");
-  dbLink.href = song.url;
-  dbLink.target = "_blank";
-  dbLink.rel = "noopener";
-  dbLink.textContent = "楽曲DB";
-  sub.appendChild(dbLink);
-
-  const spacer = document.createElement("div");
-  spacer.className = "spacer";
-  const choose = document.createElement("button");
-  choose.type = "button";
-  choose.className = "choose";
-  choose.textContent = "この曲を選ぶ";
-  choose.addEventListener("click", () => {
-    applyResult(song.id, opponent.id, false);
-    renderBattle();
-  });
-
-  el.append(brand, title, singer, credits, playerSlot, sub, spacer, choose);
+  el.append(main, side, playerSlot);
 }
 
 function renderStats() {
-  const candidates = pool();
-  const played = candidates.filter((s) => matchesOf(s.id) > 0).length;
+  const sorted = sortedPool();
+  const played = sorted.filter((s) => matchesOf(s.id) > 0).length;
+  const goalLabel = state.goal > 0 ? `Top${state.goal}` : "じっくり全曲";
+  const phaseLabel = currentPhase === "pair" ? "上位決戦（2曲）" : "4曲から選ぶ";
   document.getElementById("stats").textContent =
-    `試合数 ${state.matches} ／ 対象 ${candidates.length}曲（うち${played}曲が対戦済み）／ 知らない ${state.unknown.length}曲`;
+    `${state.matches}ラウンド ／ 対象 ${sorted.length}曲（うち${played}曲が登場済み）／ ` +
+    `知らない ${state.unknown.length}曲 ／ ${goalLabel}確定度 ${certainty(sorted)}% ／ ${phaseLabel}`;
   document.getElementById("undo").disabled = !state.undo;
 }
 
-function renderBattle(restoredPair = null) {
-  currentPair = restoredPair || nextPair();
-  const cardA = document.getElementById("card-a");
-  const cardB = document.getElementById("card-b");
-  if (!currentPair) {
-    cardA.innerHTML = "<h2>対戦できる曲が足りません</h2><p class='singer'>ブランドの絞り込みを変えるか、知らない曲リストから復活させてください。</p>";
-    cardB.innerHTML = "";
+function renderBattle(restoredSet = null) {
+  currentSet = restoredSet || nextSet();
+  const wrap = document.getElementById("cards");
+  wrap.innerHTML = "";
+  if (!currentSet || currentSet.length < 2) {
+    wrap.innerHTML = "<p class='hint'>選べる曲が足りません。ブランドの絞り込みを変えるか、知らない曲リストから復活させてください。</p>";
   } else {
-    renderCard(cardA, currentPair[0], currentPair[1]);
-    renderCard(cardB, currentPair[1], currentPair[0]);
+    currentPhase = currentSet.length === 2 ? "pair" : "four";
+    for (const song of currentSet) {
+      const el = document.createElement("article");
+      el.className = "card";
+      renderCard(el, song);
+      wrap.appendChild(el);
+    }
   }
+  document.getElementById("pick-two").hidden = currentPhase !== "four";
+  document.getElementById("pick-two").classList.toggle("active", pickTwo);
+  document.getElementById("both-like").hidden = currentPhase !== "pair";
+  document.getElementById("drop-all").textContent =
+    currentPhase === "pair" ? "両方落とす" : "全部微妙（4曲落とす）";
+  document.getElementById("battle-hint").textContent = firstPick
+    ? "1位を選びました。次に2位の曲をタップしてください。"
+    : currentPhase === "pair"
+      ? "好きな方をタップしてください。どっちも好き／両方落とすも選べます。"
+      : "一番好きな曲をタップしてください。神曲が被ったら「2曲選ぶ」も使えます。";
   renderStats();
 }
 
 function rankedSongs() {
-  if (sharedIds) {
-    return sharedIds.map((id) => songById.get(id)).filter(Boolean);
-  }
-  const brand = document.getElementById("brand-filter").value;
-  const unknown = new Set(state.unknown);
-  return songs
-    .filter((s) => !unknown.has(s.id) && matchesOf(s.id) > 0 && (!brand || s.category === brand))
-    .sort((a, b) => ratingOf(b.id) - ratingOf(a.id));
+  if (sharedIds) return sharedIds.map((id) => songById.get(id)).filter(Boolean);
+  return sortedPool().filter((s) => matchesOf(s.id) > 0 || state.seeded.includes(s.id));
+}
+
+function tierOf(song, sorted) {
+  const theta = borderMu(sorted);
+  if (ucbOf(song.id) >= theta) return "候補";
+  if (muOf(song.id) >= theta - 150) return "A";
+  if (muOf(song.id) >= theta - 350) return "B";
+  return "C";
 }
 
 function renderRanking() {
   const count = Number(document.getElementById("rank-count").value);
   const list = document.getElementById("ranking-list");
-  const ranked = rankedSongs().slice(0, count);
+  const sorted = sortedPool();
+  const ranked = rankedSongs();
   list.innerHTML = "";
   document.getElementById("ranking-empty").hidden = ranked.length > 0;
-  ranked.forEach((song, i) => {
+  document.getElementById("certainty").textContent = sharedIds ? "" :
+    `${state.goal > 0 ? "Top" + state.goal : "じっくり全曲"}確定度 ${certainty(sorted)}%` +
+    `（${state.matches}ラウンド時点。いつでも止めて共有できます）`;
+  ranked.slice(0, count).forEach((song, i) => {
     const li = document.createElement("li");
     li.style.setProperty("--brand", BRAND_COLORS[song.category] || "#e9548c");
     const pos = document.createElement("span");
@@ -287,8 +485,23 @@ function renderRanking() {
     const meta = document.createElement("span");
     meta.className = "meta";
     if (!sharedIds) {
-      const rec = record(song.id);
-      meta.textContent = `レート ${Math.round(rec.r)} ／ ${rec.m}試合 ${rec.w}勝${rec.l}敗${rec.d}分`;
+      const rec = peek(song.id);
+      meta.textContent = `${Math.round(rec.mu)} ±${Math.round(rec.sigma)} ／ ${rec.m}回登場`;
+      if (i >= goalK()) {
+        const tier = document.createElement("div");
+        tier.textContent = "ティア " + tierOf(song, sorted);
+        meta.appendChild(tier);
+        const back = document.createElement("button");
+        back.type = "button";
+        back.className = "mini-btn";
+        back.textContent = "再戦候補に戻す";
+        back.addEventListener("click", () => {
+          record(song.id).sigma = INITIAL_SIGMA;
+          saveState();
+          renderRanking();
+        });
+        meta.appendChild(back);
+      }
     }
     li.append(pos, body, meta);
     list.appendChild(li);
@@ -318,6 +531,40 @@ function renderData() {
     li.append(label, restore);
     list.appendChild(li);
   }
+  renderSeedList();
+}
+
+function renderSeedList() {
+  const list = document.getElementById("seed-list");
+  if (!list) return;
+  list.innerHTML = "";
+  for (const id of state.seeded) {
+    const song = songById.get(id);
+    if (!song) continue;
+    const li = document.createElement("li");
+    const label = document.createElement("span");
+    label.textContent = `${song.title}（${song.brand}）`;
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.textContent = "外す";
+    remove.addEventListener("click", () => {
+      state.seeded = state.seeded.filter((x) => x !== id);
+      saveState();
+      renderSeedList();
+    });
+    li.append(label, remove);
+    list.appendChild(li);
+  }
+}
+
+function seedSong(song) {
+  if (!state.seeded.includes(song.id)) state.seeded.push(song.id);
+  const rec = record(song.id);
+  if (rec.m === 0) { rec.mu = Math.max(rec.mu, SEED_MU); rec.sigma = SEED_SIGMA; }
+  state.unknown = state.unknown.filter((x) => x !== song.id);
+  saveState();
+  renderSeedList();
+  renderStats();
 }
 
 function showView(name) {
@@ -331,8 +578,7 @@ function showView(name) {
 
 function shareUrl() {
   const top = rankedSongs().slice(0, 50).map((s) => s.id);
-  const url = location.origin + location.pathname + "?r=" + top.join(",");
-  return url;
+  return location.origin + location.pathname + "?r=" + top.join(",");
 }
 
 async function copyText(text, message) {
@@ -393,12 +639,29 @@ function initEvents() {
     renderBattle();
     renderRanking();
   });
-  document.getElementById("rank-count").addEventListener("change", renderRanking);
-  document.getElementById("draw").addEventListener("click", () => {
-    if (!currentPair) return;
-    applyResult(currentPair[0].id, currentPair[1].id, true);
+  const goalSelect = document.getElementById("goal-select");
+  goalSelect.value = String(state.goal);
+  goalSelect.addEventListener("change", () => {
+    state.goal = Number(goalSelect.value);
+    saveState();
+    renderBattle();
+    renderRanking();
+  });
+  const phaseSelect = document.getElementById("phase-select");
+  phaseSelect.value = state.phaseMode;
+  phaseSelect.addEventListener("change", () => {
+    state.phaseMode = phaseSelect.value;
+    saveState();
     renderBattle();
   });
+  document.getElementById("rank-count").addEventListener("change", renderRanking);
+  document.getElementById("pick-two").addEventListener("click", () => {
+    pickTwo = !pickTwo;
+    firstPick = null;
+    renderBattle(currentSet);
+  });
+  document.getElementById("both-like").addEventListener("click", bothLike);
+  document.getElementById("drop-all").addEventListener("click", dropAll);
   document.getElementById("undo").addEventListener("click", undoLast);
   document.getElementById("share-url").addEventListener("click", () => {
     if (!rankedSongs().length) { alert("まだランキングがありません。"); return; }
@@ -425,10 +688,12 @@ function initEvents() {
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text());
-      if (!parsed.ratings || !Array.isArray(parsed.unknown)) throw new Error("形式が違います");
+      if (!parsed.ratings) throw new Error("形式が違います");
       if (!confirm("現在の途中経過を、読み込んだデータで上書きしますか？")) return;
-      state = { ratings: parsed.ratings, unknown: parsed.unknown, matches: parsed.matches || 0, undo: null };
+      state = parsed.version === 2 ? { ...freshState(), ...parsed, undo: null }
+        : migrateLegacy(parsed);
       saveState();
+      document.getElementById("goal-select").value = String(state.goal);
       renderBattle();
       renderData();
       alert("読み込みました。");
@@ -439,7 +704,7 @@ function initEvents() {
   });
   document.getElementById("reset").addEventListener("click", () => {
     if (!confirm("ランキングと途中経過をすべて消して、最初からやり直しますか？")) return;
-    state = { ratings: {}, unknown: [], matches: 0, undo: null };
+    state = freshState();
     saveState();
     renderBattle();
     renderData();
@@ -449,6 +714,24 @@ function initEvents() {
     document.getElementById("shared-banner").hidden = true;
     history.replaceState(null, "", location.pathname);
     showView("battle");
+  });
+  const seedSearch = document.getElementById("seed-search");
+  seedSearch.addEventListener("input", () => {
+    const q = seedSearch.value.trim();
+    const results = document.getElementById("seed-results");
+    results.innerHTML = "";
+    if (q.length < 2) return;
+    songs.filter((s) => s.title.includes(q)).slice(0, 10).forEach((song) => {
+      const li = document.createElement("li");
+      const label = document.createElement("span");
+      label.textContent = `${song.title}（${song.brand}）`;
+      const add = document.createElement("button");
+      add.type = "button";
+      add.textContent = "推し曲にする";
+      add.addEventListener("click", () => seedSong(song));
+      li.append(label, add);
+      results.appendChild(li);
+    });
   });
 }
 
@@ -487,6 +770,6 @@ async function main() {
 }
 
 main().catch((e) => {
-  document.getElementById("card-a").innerHTML =
-    "<h2>曲データの読み込みに失敗しました</h2><p class='singer'>" + e.message + "</p>";
+  document.getElementById("cards").innerHTML =
+    "<p class='hint'>曲データの読み込みに失敗しました: " + e.message + "</p>";
 });

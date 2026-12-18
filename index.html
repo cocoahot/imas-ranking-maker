@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>アイマス楽曲ランキングメーカー by cocoaP</title>
-<meta name="description" content="アイマス楽曲をA/Bテスト（一対比較）で選んで、自分だけのランキングを作る非公式ファンツールです。">
+<meta name="description" content="アイマス楽曲から好きな曲を選んでいくだけで、自分だけのランキングが育つ非公式ファンツールです。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <h1>アイマス楽曲ランキングメーカー <span class="by">by cocoaP</span></h1>
-  <p class="sub">2曲のうち好きな方を選ぶだけ。選ぶほど、あなたのランキングが育ちます。</p>
+  <p class="sub">4曲から一番好きな曲を選ぶだけ。絞れてきたら2曲決戦で、あなたのTopが固まります。</p>
   <nav class="tabs">
-    <button id="tab-battle" class="tab active" type="button">対戦</button>
+    <button id="tab-battle" class="tab active" type="button">選ぶ</button>
     <button id="tab-ranking" class="tab" type="button">ランキング</button>
     <button id="tab-data" class="tab" type="button">データ</button>
   </nav>
@@ -26,25 +26,39 @@
           <option value="">全ブランド</option>
         </select>
       </label>
-      <span id="stats" class="stats"></span>
+      <label>目標
+        <select id="goal-select">
+          <option value="10">Top 10</option>
+          <option value="30" selected>Top 30</option>
+          <option value="50">Top 50</option>
+          <option value="0">じっくり全曲</option>
+        </select>
+      </label>
+      <label>方式
+        <select id="phase-select">
+          <option value="auto" selected>自動</option>
+          <option value="four">4曲</option>
+          <option value="pair">2曲</option>
+        </select>
+      </label>
       <button id="undo" type="button" disabled>1手戻す</button>
     </div>
+    <p id="stats" class="stats"></p>
 
     <div id="shared-banner" class="banner" hidden>
       共有されたランキングを表示しています。
-      <button id="shared-close" type="button">自分の対戦に戻る</button>
+      <button id="shared-close" type="button">自分のランキングに戻る</button>
     </div>
 
-    <div class="versus">
-      <article class="card" id="card-a"></article>
-      <div class="vs">VS</div>
-      <article class="card" id="card-b"></article>
-    </div>
+    <div id="cards" class="cards"></div>
 
     <div class="battle-actions">
-      <button id="draw" type="button">引き分け</button>
+      <button id="pick-two" type="button">2曲選ぶ（接戦用）</button>
+      <button id="both-like" type="button" hidden>どっちも好き</button>
+      <button id="drop-all" type="button">全部微妙（4曲落とす）</button>
     </div>
-    <p class="hint">曲名の下の「この曲を選ぶ」で勝敗が記録されます。知らない曲は「知らない」で候補から外せます。</p>
+    <p id="battle-hint" class="hint"></p>
+    <p class="hint">▶で試聴、✕で知らない曲を候補から外せます。推し曲はデータタブから先に登録できます。</p>
   </section>
 
   <section id="view-ranking" hidden>
@@ -61,13 +75,20 @@
       <button id="share-url" type="button">URLで共有</button>
       <button id="copy-list" type="button">曲名一覧をコピー</button>
     </div>
+    <p id="certainty" class="stats"></p>
     <ol id="ranking-list" class="ranking"></ol>
-    <p id="ranking-empty" class="hint" hidden>まだ試合がありません。対戦タブで何曲か選んでみてください。</p>
+    <p id="ranking-empty" class="hint" hidden>まだ選んでいません。「選ぶ」タブで何曲か選んでみてください。</p>
   </section>
 
   <section id="view-data" hidden>
+    <h2>推し曲ピックアップ</h2>
+    <p>絶対好きな曲を先に登録しておくと、上位の目安として最初から入ります。0曲でも大丈夫です。</p>
+    <input id="seed-search" type="search" placeholder="曲名で検索（2文字以上）">
+    <ul id="seed-results" class="unknown"></ul>
+    <ul id="seed-list" class="unknown"></ul>
+
     <h2>保存と引き継ぎ</h2>
-    <p>途中経過はこの端末のブラウザに自動保存されます。機種変更やブラウザのデータ消去に備えて、JSONファイルで書き出しておくのがおすすめです。</p>
+    <p>途中経過はこの端末のブラウザに自動保存されます。機種変更やブラウザのデータ消去に備えて、JSONファイルで書き出しておくのがおすすめです。旧方式の記録は自動で引き継がれます。</p>
     <div class="data-actions">
       <button id="export-json" type="button">JSONを書き出す</button>
       <label class="file-label">JSONを読み込む
