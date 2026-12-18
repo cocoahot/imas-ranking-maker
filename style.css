@@ -27,11 +27,11 @@ body {
   line-height: 1.6;
 }
 header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 14px; }
-header { padding-top: 24px; text-align: center; }
+header { padding-top: 14px; text-align: center; }
 h1 { font-size: clamp(20px, 4.5vw, 30px); margin: 0 0 4px; }
 h1 .by { font-size: 0.55em; color: var(--muted); font-weight: normal; }
-.sub { color: var(--muted); margin: 0 0 16px; font-size: 14px; }
-.tabs { display: flex; gap: 8px; justify-content: center; margin-bottom: 18px; }
+.sub { color: var(--muted); margin: 0 0 10px; font-size: 14px; }
+.tabs { display: flex; gap: 8px; justify-content: center; margin-bottom: 12px; }
 .tab {
   border: 1px solid var(--border); background: var(--surface); color: var(--text);
   padding: 8px 22px; border-radius: 999px; cursor: pointer; font-size: 15px;
@@ -58,13 +58,13 @@ button.active { background: var(--accent); border-color: var(--accent); color: #
   background: var(--surface); border: 1px solid var(--accent);
   border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; font-size: 14px;
 }
-.cards { display: flex; flex-direction: column; gap: 10px; }
+.cards { display: flex; flex-direction: column; gap: 8px; }
 .card {
   position: relative;
   background: var(--surface); border: 1px solid var(--border);
   border-left: 6px solid var(--brand, var(--accent));
   border-radius: 12px; padding: 12px 14px;
-  display: flex; align-items: center; gap: 10px; min-height: 104px;
+  display: flex; align-items: center; gap: 10px; min-height: 88px;
 }
 .card.picked-first { border-color: var(--accent); outline: 2px solid var(--accent); }
 .card-main {
@@ -96,7 +96,7 @@ button.active { background: var(--accent); border-color: var(--accent); color: #
 .card:has(.player) { flex-wrap: wrap; }
 .battle-actions {
   display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
-  margin: 16px 0 6px;
+  margin: 12px 0 6px;
 }
 .battle-actions button { padding: 11px 22px; font-size: 15px; }
 .hint { color: var(--muted); font-size: 13px; text-align: center; }
