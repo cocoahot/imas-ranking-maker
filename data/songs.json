@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:01:44.988855+00:00",
+ "generated_at": "2026-12-19T23:05:27.534519+00:00",
  "source": "アイマス楽曲DB (https://fujiwarahaji.me/)",
  "brands": {
   "as": "765AS",
@@ -28127,7 +28127,7 @@
    "arranger": "山口朗彦",
    "idol_count": 20,
    "cd_count": 13,
-   "live_count": 47,
+   "live_count": 48,
    "url": "https://fujiwarahaji.me/music/sc/933",
    "unit": "シャイニーカラーズ",
    "members": [],
@@ -28435,7 +28435,7 @@
    "arranger": "大西克巳",
    "idol_count": 1,
    "cd_count": 5,
-   "live_count": 18,
+   "live_count": 19,
    "url": "https://fujiwarahaji.me/music/sc/3141",
    "unit": "イルミネーションスターズ",
    "members": [
@@ -28456,7 +28456,7 @@
    "arranger": "遠藤ナオキ",
    "idol_count": 1,
    "cd_count": 6,
-   "live_count": 14,
+   "live_count": 15,
    "url": "https://fujiwarahaji.me/music/sc/3209",
    "unit": "アンティーカ",
    "members": [],
@@ -29141,7 +29141,7 @@
    "arranger": "JUVENILE",
    "idol_count": 0,
    "cd_count": 3,
-   "live_count": 8,
+   "live_count": 9,
    "url": "https://fujiwarahaji.me/music/sc/3921",
    "unit": "",
    "members": [
@@ -29829,7 +29829,7 @@
    "arranger": "藤井健太郎",
    "idol_count": 2,
    "cd_count": 1,
-   "live_count": 5,
+   "live_count": 6,
    "url": "https://fujiwarahaji.me/music/sc/4827",
    "unit": "",
    "members": [
@@ -31063,7 +31063,7 @@
    "arranger": "くじら",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 2,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sc/6461",
    "unit": "",
    "members": [
@@ -32222,7 +32222,7 @@
    "arranger": "本多友紀",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 2,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sc/10422",
    "unit": "ストレイライト",
    "members": [
@@ -32804,7 +32804,7 @@
    "arranger": "涼木シンジ",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 1,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sc/11501",
    "unit": "I'm a Cutie Finder",
    "members": [
@@ -32827,7 +32827,7 @@
    "arranger": "YUU for YOU",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/11502",
    "unit": "I'm a Cutie Finder",
    "members": [
@@ -32871,7 +32871,7 @@
    "arranger": "Nika Lenz",
    "idol_count": 1,
    "cd_count": 1,
-   "live_count": 3,
+   "live_count": 4,
    "url": "https://fujiwarahaji.me/music/sc/11545",
    "unit": "コメティック",
    "members": [
@@ -32892,7 +32892,7 @@
    "arranger": "藤原燈太",
    "idol_count": 0,
    "cd_count": 0,
-   "live_count": 1,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sc/11570",
    "unit": "Fumage",
    "members": [
@@ -33058,7 +33058,7 @@
    "arranger": "菊池博人",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/11597",
    "unit": "Sonic Heart (and Signal)",
    "members": [
@@ -33080,7 +33080,7 @@
    "arranger": "サクマリョウ",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/11819",
    "unit": "Sonic Heart (and Signal)",
    "members": [
@@ -33102,7 +33102,7 @@
    "arranger": "Eunsol (1008)",
    "idol_count": 0,
    "cd_count": 0,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/11829",
    "unit": "∑ Desire",
    "members": [
@@ -33277,7 +33277,7 @@
    "arranger": "YUU for YOU、ペロ",
    "idol_count": 0,
    "cd_count": 0,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/11919",
    "unit": "ザ・ふたりトラベラー",
    "members": [
@@ -33320,7 +33320,7 @@
    "arranger": "Eunsol (1008)",
    "idol_count": 0,
    "cd_count": 0,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/11981",
    "unit": "∑ Desire",
    "members": [
@@ -33335,6 +33335,26 @@
    "brand": "シャイニーカラーズ"
   },
   {
+   "id": "sc-11982",
+   "category": "sc",
+   "post_id": 11982,
+   "title": "街角メランコリー",
+   "lyricist": "内田ましろ",
+   "composer": "渡辺尚",
+   "arranger": "渡辺尚",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/11982",
+   "unit": "ザ・ふたりトラベラー",
+   "members": [
+    "郁田はるき",
+    "櫻木真乃"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
    "id": "sc-12043",
    "category": "sc",
    "post_id": 12043,
@@ -33344,7 +33364,7 @@
    "arranger": "木村孝明",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/12043",
    "unit": "彼岸流",
    "members": [
@@ -33388,7 +33408,7 @@
    "arranger": "星銀乃丈",
    "idol_count": 0,
    "cd_count": 0,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/12071",
    "unit": "No 1 feel alone",
    "members": [
@@ -33410,7 +33430,7 @@
    "arranger": "ArmySlick",
    "idol_count": 0,
    "cd_count": 0,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/12090",
    "unit": "No 1 feel alone",
    "members": [
@@ -33990,7 +34010,7 @@
    "arranger": "ArmySlick",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/12242",
    "unit": "彼岸流",
    "members": [
@@ -34004,6 +34024,26 @@
    "brand": "シャイニーカラーズ"
   },
   {
+   "id": "sc-12370",
+   "category": "sc",
+   "post_id": 12370,
+   "title": "Monad",
+   "lyricist": "Risa Horie",
+   "composer": "浅井俊樹",
+   "arranger": "浅井俊樹",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/12370",
+   "unit": "Fumage",
+   "members": [
+    "幽谷霧子",
+    "浅倉透"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
    "id": "sc-12371",
    "category": "sc",
    "post_id": 12371,
@@ -34013,7 +34053,7 @@
    "arranger": "橘亮祐、篠崎あやと",
    "idol_count": 8,
    "cd_count": 0,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sc/12371",
    "unit": "シャイニーカラーズ",
    "members": [
@@ -34047,6 +34087,160 @@
     "郁田はるき"
    ],
    "video_id": "_JHu8blFzTk",
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14218",
+   "category": "sc",
+   "post_id": 14218,
+   "title": "ロンリー・デイト水性白書",
+   "lyricist": "前田甘露",
+   "composer": "OzaShin",
+   "arranger": "OzaShin",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14218",
+   "unit": "ザ・ふたりトラベラー",
+   "members": [
+    "郁田はるき",
+    "櫻木真乃"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14219",
+   "category": "sc",
+   "post_id": 14219,
+   "title": "完全上昇DAYS",
+   "lyricist": "ペロ",
+   "composer": "KOJI oba",
+   "arranger": "KOJI oba",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14219",
+   "unit": "Sonic Heart (and Signal)",
+   "members": [
+    "八宮めぐる",
+    "小宮果穂",
+    "月岡恋鐘",
+    "市川雛菜"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14220",
+   "category": "sc",
+   "post_id": 14220,
+   "title": "Broken Halo",
+   "lyricist": "YHEL、小久保祐希",
+   "composer": "Eunsol (1008)、YHEL、小久保祐希",
+   "arranger": "Eunsol (1008)",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14220",
+   "unit": "∑ Desire",
+   "members": [
+    "田中摩美々",
+    "西城樹里",
+    "芹沢あさひ",
+    "樋口円香",
+    "緋田美琴",
+    "斑鳩ルカ"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14221",
+   "category": "sc",
+   "post_id": 14221,
+   "title": "還り水-KAERIMIZU-",
+   "lyricist": "柿沼雅美",
+   "composer": "大川和音",
+   "arranger": "大川和音",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14221",
+   "unit": "彼岸流",
+   "members": [
+    "有栖川夏葉",
+    "和泉愛依",
+    "桑山千雪",
+    "風野灯織",
+    "白瀬咲耶"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14222",
+   "category": "sc",
+   "post_id": 14222,
+   "title": "キミ恋Cue世主♡",
+   "lyricist": "常楽寺澪",
+   "composer": "YUU for YOU、常楽寺澪",
+   "arranger": "YUU for YOU",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14222",
+   "unit": "I'm a Cutie Finder",
+   "members": [
+    "黛冬優子",
+    "園田智代子",
+    "鈴木羽那",
+    "七草にちか",
+    "大崎甜花"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14223",
+   "category": "sc",
+   "post_id": 14223,
+   "title": "24:00 Lazy Blue",
+   "lyricist": "Kawaii Psycho 倶楽部、kou-kei、星銀乃丈",
+   "composer": "星銀乃丈",
+   "arranger": "KBSNK、星銀乃丈",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14223",
+   "unit": "No 1 feel alone",
+   "members": [
+    "杜野凛世",
+    "大崎甘奈",
+    "福丸小糸",
+    "三峰結華"
+   ],
+   "video_id": null,
+   "brand": "シャイニーカラーズ"
+  },
+  {
+   "id": "sc-14225",
+   "category": "sc",
+   "post_id": 14225,
+   "title": "AnsokuKaku45°",
+   "lyricist": "",
+   "composer": "",
+   "arranger": "",
+   "idol_count": 0,
+   "cd_count": 0,
+   "live_count": 1,
+   "url": "https://fujiwarahaji.me/music/sc/14225",
+   "unit": "Fumage",
+   "members": [
+    "幽谷霧子",
+    "浅倉透"
+   ],
+   "video_id": null,
    "brand": "シャイニーカラーズ"
   },
   {
