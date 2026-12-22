@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:37:36.624931+00:00",
+ "generated_at": "2026-12-22T02:11:14.329720+00:00",
  "source": "アイマス楽曲DB (https://fujiwarahaji.me/)",
  "brands": {
   "as": "765AS",
@@ -17194,7 +17194,7 @@
    "composer": "アオワイファイ",
    "arranger": "アオワイファイ",
    "idol_count": 3,
-   "cd_count": 0,
+   "cd_count": 1,
    "live_count": 6,
    "url": "https://fujiwarahaji.me/music/gakuen/12196",
    "unit": "",
@@ -17424,7 +17424,7 @@
    "composer": "Ryo'LEFTY'Miyata",
    "arranger": "Ryo'LEFTY'Miyata",
    "idol_count": 3,
-   "cd_count": 0,
+   "cd_count": 1,
    "live_count": 4,
    "url": "https://fujiwarahaji.me/music/gakuen/12317",
    "unit": "",
@@ -17609,6 +17609,27 @@
     "氷渡香名江"
    ],
    "video_id": "Y_I_NOHVwzI",
+   "brand": "学園アイドルマスター"
+  },
+  {
+   "id": "gakuen-14236",
+   "category": "gakuen",
+   "post_id": 14236,
+   "title": "吉兆全開ハレの日です！！",
+   "lyricist": "チバニャン",
+   "composer": "チバニャン",
+   "arranger": "チバニャン",
+   "idol_count": 3,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/gakuen/14236",
+   "unit": "",
+   "members": [
+    "倉本千奈",
+    "姫崎莉波",
+    "紫雲清夏"
+   ],
+   "video_id": null,
    "brand": "学園アイドルマスター"
   },
   {
@@ -32891,7 +32912,7 @@
    "composer": "藤原燈太",
    "arranger": "藤原燈太",
    "idol_count": 0,
-   "cd_count": 0,
+   "cd_count": 1,
    "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sc/11570",
    "unit": "Fumage",
@@ -36897,7 +36918,7 @@
    "composer": "Mr.LIVE",
    "arranger": "Mr.LIVE",
    "idol_count": 0,
-   "cd_count": 2,
+   "cd_count": 1,
    "live_count": 0,
    "url": "https://fujiwarahaji.me/music/sidem/8622",
    "unit": "",
@@ -37272,7 +37293,7 @@
    "arranger": "石井健太郎",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8640",
    "unit": "315 STARS(インテリVer.)",
    "members": [
@@ -37309,7 +37330,7 @@
    "arranger": "島崎貴光",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 1,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8641",
    "unit": "315 STARS(メンタル Ver.)",
    "members": [
@@ -37344,7 +37365,7 @@
    "arranger": "no_my",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8642",
    "unit": "315 STARS(フィジカルVer.)",
    "members": [
@@ -37514,7 +37535,7 @@
    "arranger": "河合泰志",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 2,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8649",
    "unit": "C.FIRST",
    "members": [
@@ -37583,7 +37604,7 @@
    "arranger": "光増ハジメ",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 1,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8652",
    "unit": "315 ALLSTARS",
    "members": [
@@ -40456,7 +40477,7 @@
    "arranger": "EFFY",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 2,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8774",
    "unit": "",
    "members": [
@@ -40847,7 +40868,7 @@
    "arranger": "山本恭平",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8791",
    "unit": "F-LAGS",
    "members": [
@@ -41557,7 +41578,7 @@
    "arranger": "滝澤俊輔",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 1,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8823",
    "unit": "315プロダクション",
    "members": [],
