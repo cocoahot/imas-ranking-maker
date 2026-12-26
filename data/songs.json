@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:04:00.930381+00:00",
+ "generated_at": "2026-12-26T23:42:40.706026+00:00",
  "source": "アイマス楽曲DB (https://fujiwarahaji.me/)",
  "brands": {
   "as": "765AS",
@@ -579,6 +579,141 @@
     "灯里愛夏"
    ],
    "video_id": "vRMWpa9x_rs",
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14557",
+   "category": "876",
+   "post_id": 14557,
+   "title": "流れついて至る根源",
+   "lyricist": "Gyr0",
+   "composer": "Gyr0",
+   "arranger": "",
+   "idol_count": 3,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14557",
+   "unit": "#ヴイアラ",
+   "members": [
+    "レトラ",
+    "上水流宇宙",
+    "灯里愛夏"
+   ],
+   "video_id": null,
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14558",
+   "category": "876",
+   "post_id": 14558,
+   "title": "Light Up My Ambition!",
+   "lyricist": "松井洋平",
+   "composer": "HotaRu、灰沢ヒバナ",
+   "arranger": "",
+   "idol_count": 1,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14558",
+   "unit": "#ヴイアラ",
+   "members": [
+    "灯里愛夏"
+   ],
+   "video_id": null,
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14559",
+   "category": "876",
+   "post_id": 14559,
+   "title": "だいすきってうたってる",
+   "lyricist": "こだまさおり",
+   "composer": "HotaRu、ねりきり",
+   "arranger": "",
+   "idol_count": 1,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14559",
+   "unit": "#ヴイアラ",
+   "members": [
+    "灯里愛夏"
+   ],
+   "video_id": null,
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14560",
+   "category": "876",
+   "post_id": 14560,
+   "title": "it's逸脱dance",
+   "lyricist": "d.j.ァネイロ",
+   "composer": "d.j.ァネイロ",
+   "arranger": "",
+   "idol_count": 1,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14560",
+   "unit": "#ヴイアラ",
+   "members": [
+    "上水流宇宙"
+   ],
+   "video_id": null,
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14561",
+   "category": "876",
+   "post_id": 14561,
+   "title": "Cosmoshot",
+   "lyricist": "MIDy",
+   "composer": "MIDy",
+   "arranger": "",
+   "idol_count": 1,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14561",
+   "unit": "#ヴイアラ",
+   "members": [
+    "上水流宇宙"
+   ],
+   "video_id": null,
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14562",
+   "category": "876",
+   "post_id": 14562,
+   "title": "狼煙",
+   "lyricist": "みさつん",
+   "composer": "桑原佑介",
+   "arranger": "",
+   "idol_count": 1,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14562",
+   "unit": "#ヴイアラ",
+   "members": [
+    "レトラ"
+   ],
+   "video_id": null,
+   "brand": "876プロ"
+  },
+  {
+   "id": "876-14563",
+   "category": "876",
+   "post_id": 14563,
+   "title": "圧倒的 ONE ONE",
+   "lyricist": "レトラ、佐藤貴文",
+   "composer": "ユウフジシマ",
+   "arranger": "",
+   "idol_count": 1,
+   "cd_count": 1,
+   "live_count": 0,
+   "url": "https://fujiwarahaji.me/music/876/14563",
+   "unit": "#ヴイアラ",
+   "members": [
+    "レトラ"
+   ],
+   "video_id": null,
    "brand": "876プロ"
   },
   {
@@ -34609,7 +34744,7 @@
    "arranger": "SprightS",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8518",
    "unit": "Ｗ",
    "members": [
@@ -34763,7 +34898,7 @@
    "arranger": "山口朗彦",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8525",
    "unit": "Jupiter",
    "members": [
@@ -34899,7 +35034,7 @@
    "arranger": "イケガミキヨシ",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8531",
    "unit": "Café Parade",
    "members": [
@@ -34947,7 +35082,7 @@
    "arranger": "大西克巳",
    "idol_count": 0,
    "cd_count": 2,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8533",
    "unit": "もふもふえん",
    "members": [
@@ -34968,7 +35103,7 @@
    "arranger": "Yo-SK",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8534",
    "unit": "C.FIRST",
    "members": [
@@ -35012,7 +35147,7 @@
    "arranger": "Zeyun、星野孝文",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8536",
    "unit": "C.FIRST",
    "members": [
@@ -35374,7 +35509,7 @@
    "arranger": "大西克巳",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8551",
    "unit": "",
    "members": [
@@ -35413,7 +35548,7 @@
    "arranger": "志村真白",
    "idol_count": 0,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8553",
    "unit": "もふもふえん",
    "members": [
@@ -35951,7 +36086,7 @@
    "arranger": "桑原佑介",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8577",
    "unit": "Beit",
    "members": [
@@ -36160,7 +36295,7 @@
    "arranger": "矢野達也",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8587",
    "unit": "",
    "members": [
@@ -36565,7 +36700,7 @@
    "arranger": "桑原佑介",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8604",
    "unit": "S.E.M",
    "members": [
@@ -36681,7 +36816,7 @@
    "arranger": "中土智博",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8609",
    "unit": "Jupiter",
    "members": [
@@ -36725,7 +36860,7 @@
    "arranger": "鶴﨑輝一",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8611",
    "unit": "",
    "members": [
@@ -36826,7 +36961,7 @@
    "arranger": "山口朗彦",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8616",
    "unit": "",
    "members": [
@@ -37036,7 +37171,7 @@
    "arranger": "伊藤和馬",
    "idol_count": 2,
    "cd_count": 3,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8626",
    "unit": "C.FIRST",
    "members": [
@@ -37058,7 +37193,7 @@
    "arranger": "YASUHIRO(康寛)",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8627",
    "unit": "",
    "members": [
@@ -37200,7 +37335,7 @@
    "arranger": "小高光太郎、矢野達也",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8634",
    "unit": "Altessimo",
    "members": [
@@ -37263,7 +37398,7 @@
    "arranger": "ヒゲドライバー",
    "idol_count": 0,
    "cd_count": 3,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8637",
    "unit": "もふもふえん",
    "members": [
@@ -37476,7 +37611,7 @@
    "arranger": "清水武仁",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 1,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8645",
    "unit": "Café Parade",
    "members": [
@@ -37568,7 +37703,7 @@
    "arranger": "河合泰志",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 3,
+   "live_count": 5,
    "url": "https://fujiwarahaji.me/music/sidem/8649",
    "unit": "C.FIRST",
    "members": [
@@ -37814,7 +37949,7 @@
    "arranger": "アッシュ井上",
    "idol_count": 1,
    "cd_count": 3,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8658",
    "unit": "Ｗ",
    "members": [
@@ -37944,7 +38079,7 @@
    "arranger": "三好啓太",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8664",
    "unit": "Café Parade",
    "members": [
@@ -38075,7 +38210,7 @@
    "arranger": "山口朗彦",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8670",
    "unit": "Beit",
    "members": [
@@ -38124,7 +38259,7 @@
    "arranger": "日置江佑一朗",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8672",
    "unit": "Jupiter",
    "members": [
@@ -38240,7 +38375,7 @@
    "arranger": "小高光太郎、矢野達也",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8677",
    "unit": "Altessimo",
    "members": [
@@ -38355,7 +38490,7 @@
    "arranger": "折倉俊則",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/8682",
    "unit": "S.E.M",
    "members": [
@@ -38583,7 +38718,7 @@
    "arranger": "本多友紀",
    "idol_count": 0,
    "cd_count": 3,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8692",
    "unit": "315 ALLSTARS",
    "members": [
@@ -39555,7 +39690,7 @@
    "arranger": "小高光太郎、石倉誉之",
    "idol_count": 1,
    "cd_count": 3,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8729",
    "unit": "Altessimo",
    "members": [
@@ -39576,7 +39711,7 @@
    "arranger": "本多友紀",
    "idol_count": 1,
    "cd_count": 3,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8730",
    "unit": "Café Parade",
    "members": [
@@ -39668,7 +39803,7 @@
    "arranger": "脇眞富",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8734",
    "unit": "S.E.M",
    "members": [
@@ -40190,7 +40325,7 @@
    "arranger": "脇眞富",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8758",
    "unit": "",
    "members": [
@@ -40290,7 +40425,7 @@
    "arranger": "桑原佑介",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8763",
    "unit": "",
    "members": [
@@ -40490,7 +40625,7 @@
    "arranger": "矢鴇つかさ",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8773",
    "unit": "",
    "members": [
@@ -40795,7 +40930,7 @@
    "arranger": "中島慧、桑原佑介",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8786",
    "unit": "",
    "members": [
@@ -40880,7 +41015,7 @@
    "arranger": "渡邉俊彦",
    "idol_count": 0,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8790",
    "unit": "もふもふえん",
    "members": [
@@ -40969,7 +41104,7 @@
    "arranger": "中土智博",
    "idol_count": 1,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/8794",
    "unit": "Jupiter",
    "members": [
@@ -41543,7 +41678,7 @@
    "arranger": "山口朗彦",
    "idol_count": 1,
    "cd_count": 3,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/8820",
    "unit": "Beit",
    "members": [
@@ -41695,7 +41830,7 @@
    "arranger": "EFFY",
    "idol_count": 0,
    "cd_count": 2,
-   "live_count": 1,
+   "live_count": 3,
    "url": "https://fujiwarahaji.me/music/sidem/11014",
    "unit": "315 ALLSTARS",
    "members": [
@@ -42099,7 +42234,7 @@
    "arranger": "桑原佑介",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 2,
    "url": "https://fujiwarahaji.me/music/sidem/11030",
    "unit": "Ｗ",
    "members": [
@@ -42120,7 +42255,7 @@
    "arranger": "OzaShin",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/11031",
    "unit": "Ｗ",
    "members": [
@@ -42163,7 +42298,7 @@
    "arranger": "浅利進吾",
    "idol_count": 0,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/11033",
    "unit": "Beit",
    "members": [
@@ -42315,7 +42450,7 @@
    "arranger": "志村真白",
    "idol_count": 0,
    "cd_count": 2,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/11040",
    "unit": "S.E.M",
    "members": [
@@ -43091,7 +43226,7 @@
    "arranger": "藤井健太郎",
    "idol_count": 1,
    "cd_count": 1,
-   "live_count": 0,
+   "live_count": 1,
    "url": "https://fujiwarahaji.me/music/sidem/14241",
    "unit": "Altessimo",
    "members": [
