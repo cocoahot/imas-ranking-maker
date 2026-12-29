@@ -59,9 +59,18 @@ OVERALL_LABEL = {
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as res:
-        return res.read().decode("utf-8", "replace")
+    last_error = None
+    for attempt in range(1, 4):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as res:
+                return res.read().decode("utf-8", "replace")
+        except Exception as error:  # transient 403/5xx from the wiki host
+            last_error = error
+            print(f"  fetch failed (attempt {attempt}/3): {error}", flush=True)
+            if attempt < 3:
+                time.sleep(20)
+    raise last_error
 
 
 def normalize_title(title):
@@ -208,7 +217,13 @@ def main():
         return 0
 
     print("fetching original song list ...", flush=True)
-    rows = parse_list_page(fetch(LIST_URL))
+    try:
+        rows = parse_list_page(fetch(LIST_URL))
+    except Exception as error:
+        # Singer resolution is best-effort: keep the existing cache and let
+        # the daily data update proceed instead of failing the whole run.
+        print(f"  list fetch failed, keeping existing cache: {error}")
+        return 0
     print(f"  list rows: {len(rows)}")
 
     by_key = {}
