@@ -24,15 +24,34 @@ jobs:
             song-cache-
 
       - name: Fetch song data
-        run: python3 tools/fetch_songs.py --workers 4 --delay 0.3
+        run: |
+          for attempt in 1 2 3; do
+            if python3 tools/fetch_songs.py --workers 4 --delay 0.3; then
+              exit 0
+            fi
+            echo "Fetch failed (attempt ${attempt}/3). Retrying in 60s..."
+            sleep 60
+          done
+          echo "Fetch failed after 3 attempts."
+          exit 1
 
       - name: Resolve listening videos for new songs
         run: |
           pip install -q ytmusicapi
+          fetch_retry() {
+            for attempt in 1 2 3; do
+              if python3 tools/fetch_songs.py --workers 4 --delay 0.3; then
+                return 0
+              fi
+              echo "Fetch failed (attempt ${attempt}/3). Retrying in 60s..."
+              sleep 60
+            done
+            return 1
+          }
           python3 tools/resolve_videos.py --workers 4
-          python3 tools/fetch_songs.py --workers 4 --delay 0.3
+          fetch_retry
           python3 tools/resolve_original_singers.py
-          python3 tools/fetch_songs.py --workers 4 --delay 0.3
+          fetch_retry
 
       - name: Commit if changed
         run: |
