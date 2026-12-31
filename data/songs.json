@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:22:13.703367+00:00",
+ "generated_at": "2026-12-31T01:05:25.738000+00:00",
  "source": "アイマス楽曲DB (https://fujiwarahaji.me/)",
  "brands": {
   "as": "765AS",
@@ -498,11 +498,11 @@
    "cd_count": 0,
    "live_count": 1,
    "url": "https://fujiwarahaji.me/music/876/11535",
-   "unit": "#ヴイアラ",
+   "unit": "＃ヴイアラ",
    "members": [
-    "レトラ",
+    "灯里愛夏",
     "上水流宇宙",
-    "灯里愛夏"
+    "レトラ"
    ],
    "video_id": null,
    "brand": "876プロ"
@@ -652,11 +652,11 @@
    "cd_count": 0,
    "live_count": 1,
    "url": "https://fujiwarahaji.me/music/876/11906",
-   "unit": "#ヴイアラ",
+   "unit": "vα-liv",
    "members": [
-    "レトラ",
+    "灯里愛夏",
     "上水流宇宙",
-    "灯里愛夏"
+    "レトラ"
    ],
    "video_id": null,
    "brand": "876プロ"
@@ -675,12 +675,12 @@
    "url": "https://fujiwarahaji.me/music/876/11907",
    "unit": "876PRO ALLSTARS",
    "members": [
-    "水谷絵理",
     "日高愛",
+    "水谷絵理",
     "秋月涼",
-    "レトラ",
+    "灯里愛夏",
     "上水流宇宙",
-    "灯里愛夏"
+    "レトラ"
    ],
    "video_id": null,
    "brand": "876プロ"
